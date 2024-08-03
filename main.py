@@ -1,0 +1,131 @@
+from fastapi import FastAPI, Request , HTTPException
+import subprocess
+import json
+import logging
+import asyncio
+
+app = FastAPI()
+
+# Konfigurasi logging
+logging.basicConfig(level=logging.INFO)
+
+async def run_python_script(script_name, data):
+    python_script = f"{script_name}.py"
+    try:
+        # Jalankan program Python
+        result = await asyncio.create_subprocess_exec(
+            "python3", python_script, json.dumps(data),
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE
+        )
+        stdout, stderr = await result.communicate()
+        output = stdout.decode().strip()
+
+        if stderr:
+            logging.error(f"Error running script {python_script}: {stderr.decode().strip()}")
+            return {"status": "error", "error": stderr.decode().strip()}
+
+        try:
+            response_data = json.loads(output)
+            return response_data
+        except json.JSONDecodeError:
+            return {"status": "error", "message": "Invalid JSON output from script", "output": output}
+
+    except Exception as e:
+        logging.exception("Exception occurred while running script")
+        return {"status": "exception", "message": str(e)}
+
+@app.post("/run-task")
+async def run_script(request: Request):
+    data = await request.json()
+    script_name = data.get("script_name")
+
+    # Run the task asynchronously
+    result = await run_python_script(script_name, data)
+    return result
+
+@app.get("/check-port/{port}")
+async def check_port(port: int):
+    try:
+        process = await asyncio.create_subprocess_exec(
+            "lsof", "-i", f":{port}",
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE
+        )
+        stdout, _ = await process.communicate()
+        output = stdout.decode().strip()
+        if "node" in output:
+            return {"status": "running", "message": f"Port {port} is running with node process."}
+        elif output:
+            return {"status": "occupied", "message": f"Port {port} is occupied by another process."}
+        else:
+            return {"status": "available", "message": f"Port {port} is available."}
+    except Exception as e:
+        logging.exception("Exception occurred while checking port")
+        raise HTTPException(status_code=500, detail=str(e))
+
+@app.post("/start-appium")
+async def start_appium(request: Request):
+    data = await request.json()
+    port = data.get("port")
+    try:
+        command = f"nohup appium -p {port} > /dev/null 2>&1 &"
+        subprocess.Popen(command, shell=True)
+        logging.info(f"Appium server started on port {port}")
+        return {"status": "success", "message": f"Appium server started on port {port}"}
+    except Exception as e:
+        logging.exception("Exception occurred while starting Appium server")
+        raise HTTPException(status_code=500, detail=str(e))
+
+@app.post("/stop-appium")
+async def stop_appium(request: Request):
+    data = await request.json()
+    port = data.get("port")
+    try:
+        # Menggunakan lsof dan grep untuk menemukan PID dari proses yang menggunakan port tersebut
+        process = subprocess.Popen(f"lsof -i :{port} | grep LISTEN | awk '{{print $2}}'", 
+                                   shell=True, stdout=subprocess.PIPE)
+        pid = process.stdout.read().strip().decode()
+        if pid:
+            # Kill proses berdasarkan PID
+            subprocess.Popen(f"kill -9 {pid}", shell=True)
+            logging.info(f"Appium server on port {port} stopped")
+            return {"status": "success", "message": f"Appium server on port {port} stopped"}
+        else:
+            return {"status": "not_found", "message": f"No Appium server running on port {port}"}
+    except Exception as e:
+        logging.exception("Exception occurred while stopping Appium server")
+        raise HTTPException(status_code=500, detail=str(e))
+    
+@app.get("/check-usb-connections")
+async def check_usb_connections():
+    try:
+        # Jalankan perintah adb devices untuk mendapatkan daftar perangkat yang terhubung
+        process = subprocess.Popen(["adb", "devices"], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+        stdout, stderr = process.communicate()
+
+        if stderr:
+            logging.error(f"Error running adb devices: {stderr.decode().strip()}")
+            raise HTTPException(status_code=500, detail=f"Error running adb devices: {stderr.decode().strip()}")
+
+        output = stdout.decode().strip().split("\n")[1:]  # Hilangkan header
+        devices_status = {}
+
+        for line in output:
+            if line.strip():
+                parts = line.split()
+                device_id = parts[0]
+                status = "not_connected"
+                if len(parts) > 1:
+                    if parts[1] == "device":
+                        status = "connected"
+                    elif parts[1] == "unauthorized":
+                        status = "unauthorized"
+                    elif parts[1] == "offline":
+                        status = "offline"
+                devices_status[device_id] = status
+
+        return devices_status
+    except Exception as e:
+        logging.exception("Exception occurred while checking USB connections")
+        raise HTTPException(status_code=500, detail=str(e))
