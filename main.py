@@ -3,6 +3,7 @@ import subprocess
 import json
 import logging
 import asyncio
+import re
 
 app = FastAPI()
 
@@ -26,8 +27,13 @@ async def run_python_script(script_name, data):
             return {"status": "error", "error": stderr.decode().strip()}
 
         try:
-            response_data = json.loads(output)
-            return response_data
+            # Gunakan regex untuk mengekstrak JSON yang valid dari output
+            json_output = re.search(r'\{.*\}', output)
+            if json_output:
+                response_data = json.loads(json_output.group())
+                return response_data
+            else:
+                return {"status": "error", "message": "Invalid JSON output from script", "output": output}
         except json.JSONDecodeError:
             return {"status": "error", "message": "Invalid JSON output from script", "output": output}
 

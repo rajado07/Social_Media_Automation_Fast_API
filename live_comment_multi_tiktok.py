@@ -15,9 +15,21 @@ from selenium.common.exceptions import NoSuchElementException
 # Set up logging
 log_dir = os.path.join(os.getcwd(), 'log')
 os.makedirs(log_dir, exist_ok=True)
-log_file = os.path.join(log_dir, 'live_comment_single.log')
+log_file = os.path.join(log_dir, 'live_comment_multi_tiktok.log')
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s', filename=log_file, filemode='a')
 logger = logging.getLogger()
+
+def scroll_and_click_text(target_element_text,  driver, device_name):
+    element_found = False
+    while not element_found:
+        try:
+            time.sleep(2)
+            target_element = driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("{}")'.format(target_element_text))
+            target_element.click()
+            element_found = True
+        except Exception as e:
+            print(f"{device_name} - Element not found, scrolling...")
+            driver.find_element(MobileBy.ANDROID_UIAUTOMATOR,'new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(new UiSelector().textContains("{}"));'.format(target_element_text))
 
 def main(data):
     try:
@@ -26,6 +38,7 @@ def main(data):
 
         link = input_data["link"]
         delay = input_data["delay"]
+        profile = input_data["profile_to_use"]
         comment_to_use = input_data.get("comment_to_use", [])
     
         device_info = input_data.get("device", {})
@@ -47,11 +60,39 @@ def main(data):
             "newCommandTimeout": 300
         }
 
-        logger.info(f'Device Name :  {device_name} ,Link: {link}, Delay: {delay}, Comment To Use: {comment_to_use}')
+        logger.info(f'Device Name :  {device_name} ,Link: {link}, Delay: {delay}, Comment To Use: {comment_to_use} , Profile : {profile}')
 
         driver = webdriver.Remote(f'http://127.0.0.1:{appium_port}/wd/hub', desired_caps)
         wait = WebDriverWait(driver, 30)
 
+        subprocess.run(["adb", "-s", device_udid, "shell","input", "keyevent", "3"])  # Home
+        subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop","com.ss.android.ugc.trill"])
+
+        # PILIH PROFILE
+        wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("XBackup")'))).click()
+        wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR,'new UiSelector().textContains("Tambah Slot")'))).click()
+        time.sleep(5)
+        scroll_and_click_text(profile, driver, device_name)
+        time.sleep(5)
+
+        subprocess.run(["adb", "-s", device_udid, "shell","input", "keyevent", "3"])  # Home
+
+        # XONTLO
+        wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("XONTLO")'))).click()
+        time.sleep(5)
+        try:
+            driver.find_element(MobileBy.XPATH, '//android.widget.Button[@text="OK"]').click()
+        except NoSuchElementException:
+            pass
+        time.sleep(5)
+        TouchAction(driver).tap(None, 955, 1964, 1).perform()  # RANDOM XONTLO
+        time.sleep(5)
+        TouchAction(driver).tap(None, 955, 1777, 1).perform()  # FAST REBOOT
+
+        time.sleep(5)
+        subprocess.run(["adb", "-s", device_udid, "shell","input", "keyevent", "3"])  # Home
+
+        wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR,'new UiSelector().textContains("Fast Notepad")'))).click()
         wait.until(EC.element_to_be_clickable((MobileBy.ID, 'net.fast_notepad_notes_app.fastnotepad:id/fab'))).click()
         wait.until(EC.element_to_be_clickable((MobileBy.ID, 'net.fast_notepad_notes_app.fastnotepad:id/editText'))).click()
         wait.until(EC.element_to_be_clickable((MobileBy.ID, 'net.fast_notepad_notes_app.fastnotepad:id/editText'))).send_keys(link)
@@ -117,8 +158,6 @@ def main(data):
                 subprocess.run(["adb", "-s", device_udid, "shell", "input", "keyevent", "66"])
                 time.sleep(int(delay))
 
-        subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop", "com.ss.android.ugc.trill"])
-        subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop", "net.fast_notepad_notes_app.fastnotepad"])
         driver.quit()
         logger.info('Stopped the app and quit the driver')
 
@@ -128,8 +167,9 @@ def main(data):
             "device_id": device_info.get("id"),
             "device_name": device_name,
             "task_id": task_id,  # Tambahkan task_id ke dalam respons
-            "task_type": "live_comment_single",  # Tambahkan task_type ke dalam respons
-            "processed_at": time.strftime("%Y-%m-%d %H:%M:%S")
+            "task_type": "live_comment_multi_tiktok",  # Tambahkan task_type ke dalam respons
+            "processed_at": time.strftime("%Y-%m-%d %H:%M:%S"),
+            "message": "Success",
         }
     except Exception as e:
         # Handle exceptions and create an error response
@@ -138,13 +178,15 @@ def main(data):
             "device_id": device_info.get("id"),
             "device_name": device_name,
             "task_id": task_id,  # Tambahkan task_id ke dalam respons
-            "task_type": "live_comment_single",  # Tambahkan task_type ke dalam respons
+            "task_type": "live_comment_multi_tiktok",  # Tambahkan task_type ke dalam respons
             "processed_at": time.strftime("%Y-%m-%d %H:%M:%S"),
             "message": f"{str(e)}\n{traceback.format_exc()}"
         }
         logger.error(f'Error occurred: {response["message"]}')
     finally:
-        # Ensure the driver is quit properly if it was created
+        subprocess.run(["adb", "-s", device_udid, "shell","input", "keyevent", "3"])  # Home
+        subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop","com.ss.android.ugc.trill"])
+        subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop", "net.fast_notepad_notes_app.fastnotepad"])
         try:
             driver.quit()
         except Exception:

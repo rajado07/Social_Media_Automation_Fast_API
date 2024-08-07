@@ -10,12 +10,12 @@ from appium.webdriver.common.touch_action import TouchAction
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from appium.webdriver.common.mobileby import MobileBy
-from selenium.common.exceptions import NoSuchElementException
+from selenium.common.exceptions import NoSuchElementException, TimeoutException, WebDriverException
 
 # Set up logging
 log_dir = os.path.join(os.getcwd(), 'log')
 os.makedirs(log_dir, exist_ok=True)
-log_file = os.path.join(log_dir, 'live_comment_multi.log')
+log_file = os.path.join(log_dir, 'live_comment_multi_shopee.log')
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s', filename=log_file, filemode='a')
 logger = logging.getLogger()
 
@@ -105,61 +105,44 @@ def main(data):
         time.sleep(10)
 
         try:
-            driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("allow")').click()
-            logger.info('Clicked "allow" button')
-        except NoSuchElementException:
-            logger.warning('No "allow" button found')
-            pass
-        try:
-            driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Not now")').click()
-            logger.info('Clicked "Not now" button')
-        except NoSuchElementException:
-            logger.warning('No "Not now" button found')
-            pass
-        try:
-            driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Follow your friends")').click()
-            TouchAction(driver).tap(None, 560, 300, 1).perform()
-            logger.info('Clicked "Follow your friends" button and performed tap action')
-        except NoSuchElementException:
-            logger.warning('No "Follow your friends" button found')
-            pass
+            wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Live")'))).click()
+            wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("LIVE")'))).click()
+            logger.info('LIVE element found and clicked')
+            live = True
+        except TimeoutException:
+            logger.warning('LIVE element not found')
+            live = False
 
-        text_comment_ditemukan = True
-        comment_coordinates = (524, 2277)  # Default coordinates
+        if live:
+            text_comment_ditemukan = True
+            comment_coordinates = (524, 2277)  # Default coordinates
 
-        try:
-            comment_element = driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Add")')
-            logger.info('Found "Add" element')
-        except NoSuchElementException:
             try:
-                comment_element = driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Comment")')
-                logger.info('Found "Comment" element')
+                comment_element = driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Beri Komentar")')
+                logger.info('Found "Beri Komentar" element')
             except NoSuchElementException:
                 text_comment_ditemukan = False
-                logger.warning('No "Add" or "Comment" element found')
+                logger.warning('No "Beri Komentar" element found')
                 comment_element = None
+                return
 
-        if comment_element:
-            comment_location = comment_element.location
-            comment_size = comment_element.size
-            comment_coordinates = (comment_location['x'] + comment_size['width'] // 2,
-                                   comment_location['y'] + comment_size['height'] // 2)
-        for comment in comment_to_use:
-            if text_comment_ditemukan:
-                # Tap on the location of the "Add" or "Comment" element
-                subprocess.run(["adb", "-s", device_udid, "shell", "input", "tap", str(comment_coordinates[0]), str(comment_coordinates[1])])
-                time.sleep(1)
-                element = driver.find_element(MobileBy.CLASS_NAME, 'android.widget.EditText')
-                element.set_text(comment.strip())  # Menghapus spasi di awal dan akhir komentar
-                logger.info(f'Entered comment: {comment.strip()}')
+            if comment_element:
+                comment_location = comment_element.location
+                comment_size = comment_element.size
+                comment_coordinates = (comment_location['x'] + comment_size['width'] // 2, comment_location['y'] + comment_size['height'] // 2)
 
-                time.sleep(1)
+            for comment in comment_to_use:
+                if text_comment_ditemukan:
+                    # Tap on the location of the "Add" or "Comment" element
+                    subprocess.run(["adb", "-s", device_udid, "shell", "input", "tap", str(comment_coordinates[0]), str(comment_coordinates[1])])
+                    time.sleep(1)
+                    element = driver.find_element(MobileBy.CLASS_NAME, 'android.widget.EditText')
+                    element.set_text(comment.strip())  # Menghapus spasi di awal dan akhir komentar
+                    time.sleep(5)
+                    TouchAction(driver).tap(None, 1013, 1496,1).perform()  # Post Komentar
+                    logger.info(f'Entered comment: {comment.strip()}')
+                    time.sleep(int(delay))
 
-                subprocess.run(["adb", "-s", device_udid, "shell", "input", "keyevent", "66"])
-                time.sleep(int(delay))
-
-        subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop", "com.ss.android.ugc.trill"])
-        subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop", "net.fast_notepad_notes_app.fastnotepad"])
         driver.quit()
         logger.info('Stopped the app and quit the driver')
 
@@ -169,8 +152,9 @@ def main(data):
             "device_id": device_info.get("id"),
             "device_name": device_name,
             "task_id": task_id,  # Tambahkan task_id ke dalam respons
-            "task_type": "live_comment_multi",  # Tambahkan task_type ke dalam respons
-            "processed_at": time.strftime("%Y-%m-%d %H:%M:%S")
+            "task_type": "live_comment_multi_shopee",  # Tambahkan task_type ke dalam respons
+            "processed_at": time.strftime("%Y-%m-%d %H:%M:%S"),
+            "message": "Success",
         }
     except Exception as e:
         # Handle exceptions and create an error response
@@ -179,13 +163,15 @@ def main(data):
             "device_id": device_info.get("id"),
             "device_name": device_name,
             "task_id": task_id,  # Tambahkan task_id ke dalam respons
-            "task_type": "live_comment_multi",  # Tambahkan task_type ke dalam respons
+            "task_type": "live_comment_multi_shopee",  # Tambahkan task_type ke dalam respons
             "processed_at": time.strftime("%Y-%m-%d %H:%M:%S"),
             "message": f"{str(e)}\n{traceback.format_exc()}"
         }
         logger.error(f'Error occurred: {response["message"]}')
     finally:
-        # Ensure the driver is quit properly if it was created
+        subprocess.run(["adb", "-s", device_udid, "shell","input", "keyevent", "3"])  # Home
+        subprocess.run(["adb", "-s", device_udid, "shell","am", "force-stop", "net.fast_notepad_notes_app.fastnotepad"])  # Close FastNotepad
+        subprocess.run(["adb", "-s", device_udid, "shell", "am","force-stop", "com.shopee.id"])  # Close Shopee
         try:
             driver.quit()
         except Exception:
