@@ -2,31 +2,42 @@ import sys
 import json
 import time
 import random
-
+import os
 import subprocess
 import traceback
-import datetime
+import helper
+import logging
 from appium import webdriver
 from appium.webdriver.common.touch_action import TouchAction
 from selenium.common.exceptions import NoSuchElementException
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from appium.webdriver.common.mobileby import MobileBy
-from selenium.common.exceptions import TimeoutException , WebDriverException
+from selenium.common.exceptions import TimeoutException, WebDriverException
 
-
+# Set up logging
+log_dir = os.path.join(os.getcwd(), 'log')
+os.makedirs(log_dir, exist_ok=True)
+log_file = os.path.join(log_dir, 'live_view_tiktok.log')
+logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s', filename=log_file, filemode='a')
+logger = logging.getLogger()
 
 def tap_tap_likes(device_udid, like_count, start=1, x_range=(500, 700), y_range=(500, 800), delay_range=(0.1, 0.3)):
-    # logger.info(f"{deviceUdid} - Melakukan Tap Tap Likes Sebanyak :{like_count}")
+    logger.info(f"{device_udid} - Starting Tap Tap Likes for {like_count} times")
+    successful_likes = 0
     for i in range(start, like_count):
-        x = random.randint(*x_range)
-        y = random.randint(*y_range)
-        subprocess.run(["adb", "-s", device_udid, "shell", "input", "tap", str(x), str(y)])
-        delay = random.uniform(*delay_range)
-        time.sleep(delay)
+        try:
+            x = random.randint(*x_range)
+            y = random.randint(*y_range)
+            subprocess.run(["adb", "-s", device_udid, "shell", "input", "tap", str(x), str(y)])
+            delay = random.uniform(*delay_range)
+            time.sleep(delay)
+            successful_likes += 1
+        except Exception as e:
+            logger.error(f"Error tapping like at iteration {i}: {e}")
+    return successful_likes
 
-def perform_shares(driver,device_name,wait, start=1, end=3, share_button_coords=(994, 2266), delay=2):
-    # logger.info(f"{deviceName} - Melakukan Share")
+def perform_shares(driver, wait, start=1, end=3, share_button_coords=(994, 2266), delay=2):
     for i in range(start, end):
         TouchAction(driver).tap(None, *share_button_coords, 1).perform()
         wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Copy link")'))).click()
@@ -34,20 +45,22 @@ def perform_shares(driver,device_name,wait, start=1, end=3, share_button_coords=
 
 def main(data):
     try:
-        # Parse the input JSON data
         input_data = json.loads(data)
         
         links = input_data["links"]
         like_speed = input_data["like_speed"]
-        like_count = input_data["like_count"]
         device_info = input_data.get("device", {})
         task_id = input_data.get("id")  
 
-        # Extract necessary details from the device_info
         device_name = device_info.get("name")
         device_udid = device_info.get("serial_number")
         system_port = device_info.get("system_port")
         appium_port = device_info.get("server_port")
+
+        like_count = 200
+        total_like = 0
+
+        logger.info(f"Starting task {task_id} for device {device_name} ({device_udid})")
 
         desired_caps = {
             "platformName": "Android",
@@ -64,9 +77,10 @@ def main(data):
         wait = WebDriverWait(driver, 30)
 
         subprocess.run(["adb", "-s", device_udid, "shell","input", "keyevent", "3"])  # Home
-        subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop","com.ss.android.ugc.trill"])  # Memastikan Close App Tiktok
- 
-        # BUKA LINK GOOGLE DRIVE VIA FASTNOTEPAD
+        subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop","com.ss.android.ugc.trill"])  # Close TikTok app
+
+        # Open Google Drive link via Fast Notepad
+        logger.info("Opening Google Drive link via Fast Notepad")
         wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Fast Notepad")'))).click()
         wait.until(EC.element_to_be_clickable((MobileBy.ID, 'net.fast_notepad_notes_app.fastnotepad:id/fab'))).click()
         wait.until(EC.element_to_be_clickable((MobileBy.ID, 'net.fast_notepad_notes_app.fastnotepad:id/editText'))).click()
@@ -75,31 +89,31 @@ def main(data):
         wait.until(EC.element_to_be_clickable((MobileBy.ID, 'net.fast_notepad_notes_app.fastnotepad:id/text1'))).click()
 
         time.sleep(3)
-        TouchAction(driver).tap(None, 89, 297,1).perform()  # CLICK LINK URL
+        TouchAction(driver).tap(None, 89, 297, 1).perform()  # Click on URL link
         time.sleep(10)
 
         try:
-            driver.find_element(MobileBy.ANDROID_UIAUTOMATOR,'new UiSelector().textContains("allow")').click()
+            driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("allow")').click()
         except NoSuchElementException:
             pass
         try:
-            driver.find_element(MobileBy.ANDROID_UIAUTOMATOR,'new UiSelector().textContains("Not now")').click()
+            driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Not now")').click()
         except NoSuchElementException:
             pass
         try:
-            driver.find_element(MobileBy.ANDROID_UIAUTOMATOR,'new UiSelector().textContains("Follow your friends")').click()
+            driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Follow your friends")').click()
             TouchAction(driver).tap(None, 560, 300, 1).perform()
         except NoSuchElementException:
             pass
 
         try:
-            driver.find_element(MobileBy.ANDROID_UIAUTOMATOR,'new UiSelector().textContains("Verify to continue")')
+            driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Verify to continue")')
             time.sleep(3)
             TouchAction(driver).tap(None, 917, 824, 1).perform()
             time.sleep(5)
 
             try:
-                driver.find_element(MobileBy.ANDROID_UIAUTOMATOR,'new UiSelector().textContains("Verify to continue")')
+                driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Verify to continue")')
                 time.sleep(3)
                 TouchAction(driver).tap(None, 917, 824, 1).perform()
             except NoSuchElementException:
@@ -108,21 +122,18 @@ def main(data):
         except NoSuchElementException:
             pass
 
-        # wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Shop")'))) # MEMASTIKAN BERADA D HALAMAN LIVE
-
         start_like = time.time()
-        target_time = start_like + (like_speed * 60)  # 30 menit * 60 detik
+        target_time = start_like + (like_speed * 60)  # 30 minutes * 60 seconds
 
         while time.time() < target_time:
-
             try:
-                driver.find_element(MobileBy.ANDROID_UIAUTOMATOR,'new UiSelector().textContains("Verify to continue")')
+                driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Verify to continue")')
                 time.sleep(3)
                 TouchAction(driver).tap(None, 917, 824, 1).perform()
                 time.sleep(5)
 
                 try:
-                    driver.find_element(MobileBy.ANDROID_UIAUTOMATOR,'new UiSelector().textContains("Verify to continue")')
+                    driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Verify to continue")')
                     time.sleep(3)
                     TouchAction(driver).tap(None, 917, 824, 1).perform()
                 except NoSuchElementException:
@@ -131,11 +142,14 @@ def main(data):
             except NoSuchElementException:
                 pass
             
-            tap_tap_likes(device_udid, like_count)
+            total_like += tap_tap_likes(device_udid, like_count)
             time.sleep(5)
 
-        subprocess.run(["adb", "-s", device_udid, "shell", "am","force-stop", "com.ss.android.ugc.trill"])
-        subprocess.run(["adb", "-s", device_udid, "shell", "am","force-stop", "net.fast_notepad_notes_app.fastnotepad"])
+            status = helper.check_task_status("LiveView", task_id)
+            if status == 4:
+                logger.info('Task status is 4, breaking the loop')
+                break
+
         driver.quit()
         
         # Create a response dictionary
@@ -145,25 +159,29 @@ def main(data):
             "device_name": device_name,
             "task_id": task_id,  
             "task_type": "live_view_tiktok", 
-            "like_count": like_count, 
+            "like_count": total_like, 
             "processed_at": time.strftime("%Y-%m-%d %H:%M:%S"),
             "message": "Success",
         }
+        logger.info(f"Task completed successfully with {total_like} likes.")
 
     except Exception as e:
         # Handle exceptions and create an error response
+        logger.error(f"An error occurred: {e}")
         response = {
             "status": "error",
             "device_id": device_info.get("id"),
             "device_name": device_name,
             "task_id": task_id,  
             "task_type": "live_view_tiktok", 
-            "like_count": like_count, 
+            "like_count": total_like, 
             "processed_at": time.strftime("%Y-%m-%d %H:%M:%S"),
             "message": f"{str(e)}\n{traceback.format_exc()}"
         }
     finally:
-        # Ensure the driver is quit properly if it was created
+        subprocess.run(["adb", "-s", device_udid, "shell", "input", "keyevent", "3"])  # Home
+        subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop", "com.ss.android.ugc.trill"])
+        subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop", "net.fast_notepad_notes_app.fastnotepad"])
         try:
             driver.quit()
         except Exception:

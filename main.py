@@ -135,3 +135,24 @@ async def check_usb_connections():
     except Exception as e:
         logging.exception("Exception occurred while checking USB connections")
         raise HTTPException(status_code=500, detail=str(e))
+    
+
+@app.post("/reboot")
+async def reboot_device(request: Request):
+    data = await request.json()
+    serial_number = data.get("serial_number")
+
+    if not serial_number:
+        raise HTTPException(status_code=400, detail="Serial number is required")
+
+    # Command to reboot the device using adb with the provided serial number
+    command = f"adb -s {serial_number} reboot"
+
+    try:
+        # Execute the reboot command
+        subprocess.run(command, shell=True, check=True)
+        logging.info(f"Device with serial number {serial_number} is rebooting.")
+        return {"message": f"Device with serial number {serial_number} is rebooting."}
+    except subprocess.CalledProcessError as e:
+        logging.error(f"Failed to reboot device: {e}")
+        raise HTTPException(status_code=500, detail=f"Failed to reboot device: {e}")

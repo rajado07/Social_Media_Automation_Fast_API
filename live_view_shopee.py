@@ -3,7 +3,7 @@ import json
 import time
 import subprocess
 import traceback
-import datetime
+import helper
 import os
 from appium import webdriver
 from appium.webdriver.common.touch_action import TouchAction
@@ -100,6 +100,11 @@ def main(data):
                 if not element_found:
                     logger.info('Element with text "Beri Komentar" not found after 20 iterations, exiting.')
                     break
+                
+            status = helper.check_task_status("LiveView", task_id)
+            if status == 4:
+                logger.info('Task status is 4, breaking the loop')
+                break
                 
             driver.quit()
             logger.info(f'Finished processing link: {link}')

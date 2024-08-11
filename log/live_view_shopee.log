@@ -17558,3 +17558,1286 @@ NoSuchDriverError: A session is either terminated or not started
 2024-08-07 16:11:51,383 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
 2024-08-07 16:11:51,383 - INFO - Task completed successfully
 2024-08-07 16:11:51,567 - INFO - Response sent
+2024-08-09 00:02:33,278 - INFO - Input data parsed
+2024-08-09 00:02:33,278 - INFO - Input data parsed
+2024-08-09 00:02:33,279 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 00:02:33,279 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 00:02:50,945 - INFO - Entered link into Fast Notepad
+2024-08-09 00:02:54,534 - INFO - Entered link into Fast Notepad
+2024-08-09 00:03:00,326 - INFO - Clicked on the link URL
+2024-08-09 00:03:02,985 - INFO - Clicked on the link URL
+2024-08-09 00:03:11,798 - INFO - Live element clicked
+2024-08-09 00:03:42,055 - WARNING - LIVE element not found
+2024-08-09 00:03:42,279 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 00:03:42,279 - INFO - Task completed successfully
+2024-08-09 00:03:42,527 - INFO - Response sent
+2024-08-09 00:03:43,470 - WARNING - LIVE element not found
+2024-08-09 00:03:43,767 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 00:03:43,767 - INFO - Task completed successfully
+2024-08-09 00:03:44,209 - INFO - Response sent
+2024-08-09 00:03:51,230 - INFO - Input data parsed
+2024-08-09 00:03:51,230 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 00:03:51,239 - INFO - Input data parsed
+2024-08-09 00:03:51,239 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 00:04:01,089 - INFO - Entered link into Fast Notepad
+2024-08-09 00:04:01,671 - INFO - Entered link into Fast Notepad
+2024-08-09 00:04:10,081 - INFO - Clicked on the link URL
+2024-08-09 00:04:11,519 - INFO - Clicked on the link URL
+2024-08-09 00:04:50,199 - WARNING - LIVE element not found
+2024-08-09 00:04:50,497 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 00:04:50,497 - INFO - Task completed successfully
+2024-08-09 00:04:50,876 - INFO - Response sent
+2024-08-09 00:04:52,007 - WARNING - LIVE element not found
+2024-08-09 00:04:52,279 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 00:04:52,279 - INFO - Task completed successfully
+2024-08-09 00:04:52,534 - INFO - Response sent
+2024-08-09 00:05:00,770 - INFO - Input data parsed
+2024-08-09 00:05:00,770 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 00:05:01,726 - INFO - Input data parsed
+2024-08-09 00:05:01,726 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 00:05:10,218 - INFO - Entered link into Fast Notepad
+2024-08-09 00:05:12,063 - INFO - Entered link into Fast Notepad
+2024-08-09 00:05:20,245 - INFO - Clicked on the link URL
+2024-08-09 00:05:20,426 - INFO - Clicked on the link URL
+2024-08-09 00:06:00,282 - WARNING - LIVE element not found
+2024-08-09 00:06:00,506 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 00:06:00,506 - INFO - Task completed successfully
+2024-08-09 00:06:00,514 - WARNING - LIVE element not found
+2024-08-09 00:06:00,765 - INFO - Response sent
+2024-08-09 00:06:00,857 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 00:06:00,857 - INFO - Task completed successfully
+2024-08-09 00:06:01,257 - INFO - Response sent
+2024-08-09 00:06:11,530 - INFO - Input data parsed
+2024-08-09 00:06:11,530 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 00:06:12,099 - INFO - Input data parsed
+2024-08-09 00:06:12,099 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 00:06:20,634 - INFO - Entered link into Fast Notepad
+2024-08-09 00:06:22,407 - INFO - Entered link into Fast Notepad
+2024-08-09 00:06:30,115 - INFO - Clicked on the link URL
+2024-08-09 00:06:31,772 - INFO - Clicked on the link URL
+2024-08-09 00:07:10,191 - WARNING - LIVE element not found
+2024-08-09 00:07:10,484 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 00:07:10,485 - INFO - Task completed successfully
+2024-08-09 00:07:10,846 - INFO - Response sent
+2024-08-09 00:07:12,422 - WARNING - LIVE element not found
+2024-08-09 00:07:12,651 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 00:07:12,651 - INFO - Task completed successfully
+2024-08-09 00:07:12,839 - INFO - Response sent
+2024-08-09 16:41:31,193 - INFO - Input data parsed
+2024-08-09 16:41:31,194 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:41:31,482 - INFO - Input data parsed
+2024-08-09 16:41:31,483 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:41:40,619 - INFO - Entered link into Fast Notepad
+2024-08-09 16:41:42,592 - INFO - Entered link into Fast Notepad
+2024-08-09 16:41:51,012 - INFO - Clicked on the link URL
+2024-08-09 16:41:52,328 - INFO - Clicked on the link URL
+2024-08-09 16:42:31,597 - WARNING - LIVE element not found
+2024-08-09 16:42:31,598 - ERROR - Error occurred: local variable 'status' referenced before assignment
+Traceback (most recent call last):
+  File "/home/rajab/laravel/myproject/techtok-fastapi/live_view_shopee.py", line 109, in main
+    status = helper.check_task_status("LiveView", task_id)
+UnboundLocalError: local variable 'status' referenced before assignment
+
+2024-08-09 16:42:32,425 - WARNING - LIVE element not found
+2024-08-09 16:42:32,425 - ERROR - Error occurred: local variable 'status' referenced before assignment
+Traceback (most recent call last):
+  File "/home/rajab/laravel/myproject/techtok-fastapi/live_view_shopee.py", line 109, in main
+    status = helper.check_task_status("LiveView", task_id)
+UnboundLocalError: local variable 'status' referenced before assignment
+
+2024-08-09 16:42:32,466 - INFO - Response sent
+2024-08-09 16:42:32,905 - INFO - Response sent
+2024-08-09 16:42:34,764 - INFO - Input data parsed
+2024-08-09 16:42:34,764 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:42:35,548 - INFO - Input data parsed
+2024-08-09 16:42:35,548 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:42:44,422 - INFO - Entered link into Fast Notepad
+2024-08-09 16:42:45,836 - INFO - Entered link into Fast Notepad
+2024-08-09 16:42:54,220 - INFO - Clicked on the link URL
+2024-08-09 16:42:57,289 - INFO - Clicked on the link URL
+2024-08-09 16:43:34,332 - WARNING - LIVE element not found
+2024-08-09 16:43:34,668 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 16:43:34,668 - INFO - Task completed successfully
+2024-08-09 16:43:34,962 - INFO - Response sent
+2024-08-09 16:43:37,585 - WARNING - LIVE element not found
+2024-08-09 16:43:37,830 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 16:43:37,830 - INFO - Task completed successfully
+2024-08-09 16:43:38,066 - INFO - Response sent
+2024-08-09 16:43:41,251 - INFO - Input data parsed
+2024-08-09 16:43:41,251 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:43:41,333 - INFO - Input data parsed
+2024-08-09 16:43:41,333 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:43:50,370 - INFO - Entered link into Fast Notepad
+2024-08-09 16:43:51,609 - INFO - Entered link into Fast Notepad
+2024-08-09 16:44:00,441 - INFO - Clicked on the link URL
+2024-08-09 16:44:00,942 - INFO - Clicked on the link URL
+2024-08-09 16:44:41,096 - WARNING - LIVE element not found
+2024-08-09 16:44:41,221 - WARNING - LIVE element not found
+2024-08-09 16:44:41,290 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 16:44:41,290 - INFO - Task completed successfully
+2024-08-09 16:44:41,533 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 16:44:41,533 - INFO - Task completed successfully
+2024-08-09 16:44:41,567 - INFO - Response sent
+2024-08-09 16:44:41,972 - INFO - Response sent
+2024-08-09 16:44:50,827 - INFO - Input data parsed
+2024-08-09 16:44:50,827 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:44:50,850 - INFO - Input data parsed
+2024-08-09 16:44:50,850 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:45:00,125 - INFO - Entered link into Fast Notepad
+2024-08-09 16:45:01,565 - INFO - Entered link into Fast Notepad
+2024-08-09 16:45:09,880 - INFO - Clicked on the link URL
+2024-08-09 16:45:10,293 - INFO - Clicked on the link URL
+2024-08-09 16:45:50,354 - WARNING - LIVE element not found
+2024-08-09 16:45:50,406 - WARNING - LIVE element not found
+2024-08-09 16:45:50,667 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 16:45:50,668 - INFO - Task completed successfully
+2024-08-09 16:45:50,713 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 16:45:50,713 - INFO - Task completed successfully
+2024-08-09 16:45:50,959 - INFO - Response sent
+2024-08-09 16:45:51,081 - INFO - Response sent
+2024-08-09 16:46:02,256 - INFO - Input data parsed
+2024-08-09 16:46:02,256 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:46:02,262 - INFO - Input data parsed
+2024-08-09 16:46:02,262 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:46:11,499 - INFO - Entered link into Fast Notepad
+2024-08-09 16:46:12,742 - INFO - Entered link into Fast Notepad
+2024-08-09 16:46:20,422 - INFO - Clicked on the link URL
+2024-08-09 16:46:23,034 - INFO - Clicked on the link URL
+2024-08-09 16:47:00,498 - WARNING - LIVE element not found
+2024-08-09 16:47:00,744 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 16:47:00,744 - INFO - Starting process for link: https://www.tiktok.com/@realfood.id/live
+2024-08-09 16:47:03,460 - WARNING - LIVE element not found
+2024-08-09 16:47:03,697 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 16:47:03,698 - INFO - Starting process for link: https://www.tiktok.com/@realfood.id/live
+2024-08-09 16:47:10,661 - INFO - Entered link into Fast Notepad
+2024-08-09 16:47:12,612 - INFO - Entered link into Fast Notepad
+2024-08-09 16:47:18,280 - INFO - Clicked on the link URL
+2024-08-09 16:47:21,017 - INFO - Clicked on the link URL
+2024-08-09 16:48:01,408 - WARNING - LIVE element not found
+2024-08-09 16:48:01,673 - INFO - Finished processing link: https://www.tiktok.com/@realfood.id/live
+2024-08-09 16:48:01,673 - INFO - Task completed successfully
+2024-08-09 16:48:01,800 - INFO - Response sent
+2024-08-09 16:48:11,221 - WARNING - LIVE element not found
+2024-08-09 16:48:11,538 - INFO - Finished processing link: https://www.tiktok.com/@realfood.id/live
+2024-08-09 16:48:11,538 - INFO - Task completed successfully
+2024-08-09 16:48:12,039 - INFO - Response sent
+2024-08-09 16:48:14,078 - INFO - Input data parsed
+2024-08-09 16:48:14,078 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:48:14,747 - INFO - Input data parsed
+2024-08-09 16:48:14,747 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:48:23,200 - INFO - Entered link into Fast Notepad
+2024-08-09 16:48:26,324 - INFO - Entered link into Fast Notepad
+2024-08-09 16:48:32,484 - INFO - Clicked on the link URL
+2024-08-09 16:48:34,725 - INFO - Clicked on the link URL
+2024-08-09 16:49:12,743 - WARNING - LIVE element not found
+2024-08-09 16:49:13,034 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 16:49:13,035 - INFO - Starting process for link: https://www.tiktok.com/@realfood.id/live
+2024-08-09 16:49:15,221 - WARNING - LIVE element not found
+2024-08-09 16:49:15,525 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 16:49:15,525 - INFO - Starting process for link: https://www.tiktok.com/@realfood.id/live
+2024-08-09 16:49:21,967 - INFO - Entered link into Fast Notepad
+2024-08-09 16:49:26,283 - INFO - Entered link into Fast Notepad
+2024-08-09 16:49:29,578 - INFO - Clicked on the link URL
+2024-08-09 16:49:43,478 - INFO - Clicked on the link URL
+2024-08-09 16:50:09,981 - WARNING - LIVE element not found
+2024-08-09 16:50:10,229 - INFO - Finished processing link: https://www.tiktok.com/@realfood.id/live
+2024-08-09 16:50:10,229 - INFO - Task completed successfully
+2024-08-09 16:50:10,384 - INFO - Response sent
+2024-08-09 16:50:20,830 - INFO - Input data parsed
+2024-08-09 16:50:20,830 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:50:29,605 - INFO - Entered link into Fast Notepad
+2024-08-09 16:50:36,406 - WARNING - LIVE element not found
+2024-08-09 16:50:36,629 - INFO - Finished processing link: https://www.tiktok.com/@realfood.id/live
+2024-08-09 16:50:36,629 - INFO - Task completed successfully
+2024-08-09 16:50:36,973 - INFO - Response sent
+2024-08-09 16:50:40,123 - INFO - Clicked on the link URL
+2024-08-09 16:50:41,797 - INFO - Input data parsed
+2024-08-09 16:50:41,798 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:50:53,240 - INFO - Entered link into Fast Notepad
+2024-08-09 16:51:01,058 - INFO - Clicked on the link URL
+2024-08-09 16:51:20,289 - WARNING - LIVE element not found
+2024-08-09 16:51:20,550 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 16:51:20,550 - INFO - Starting process for link: https://www.tiktok.com/@realfood.id/live
+2024-08-09 16:51:29,517 - INFO - Entered link into Fast Notepad
+2024-08-09 16:51:36,935 - INFO - Clicked on the link URL
+2024-08-09 16:51:41,153 - WARNING - LIVE element not found
+2024-08-09 16:51:41,512 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 16:51:41,512 - INFO - Starting process for link: https://www.tiktok.com/@realfood.id/live
+2024-08-09 16:51:53,052 - INFO - Entered link into Fast Notepad
+2024-08-09 16:52:10,893 - INFO - Clicked on the link URL
+2024-08-09 16:52:17,267 - WARNING - LIVE element not found
+2024-08-09 16:52:17,506 - INFO - Finished processing link: https://www.tiktok.com/@realfood.id/live
+2024-08-09 16:52:17,506 - INFO - Task completed successfully
+2024-08-09 16:52:17,624 - INFO - Response sent
+2024-08-09 16:52:20,905 - INFO - Input data parsed
+2024-08-09 16:52:20,905 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:52:29,665 - INFO - Entered link into Fast Notepad
+2024-08-09 16:52:39,077 - INFO - Clicked on the link URL
+2024-08-09 16:53:03,561 - WARNING - LIVE element not found
+2024-08-09 16:53:03,827 - INFO - Finished processing link: https://www.tiktok.com/@realfood.id/live
+2024-08-09 16:53:03,828 - INFO - Task completed successfully
+2024-08-09 16:53:04,199 - INFO - Response sent
+2024-08-09 16:53:10,765 - INFO - Input data parsed
+2024-08-09 16:53:10,765 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:53:19,127 - WARNING - LIVE element not found
+2024-08-09 16:53:19,379 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 16:53:19,379 - INFO - Starting process for link: https://www.tiktok.com/@realfood.id/live
+2024-08-09 16:53:22,279 - INFO - Entered link into Fast Notepad
+2024-08-09 16:53:28,634 - INFO - Entered link into Fast Notepad
+2024-08-09 16:53:30,795 - INFO - Clicked on the link URL
+2024-08-09 16:53:36,036 - INFO - Clicked on the link URL
+2024-08-09 16:54:11,410 - WARNING - LIVE element not found
+2024-08-09 16:54:11,807 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 16:54:11,807 - INFO - Starting process for link: https://www.tiktok.com/@realfood.id/live
+2024-08-09 16:54:16,050 - WARNING - LIVE element not found
+2024-08-09 16:54:16,279 - INFO - Finished processing link: https://www.tiktok.com/@realfood.id/live
+2024-08-09 16:54:16,280 - INFO - Task completed successfully
+2024-08-09 16:54:16,406 - INFO - Response sent
+2024-08-09 16:54:20,983 - INFO - Input data parsed
+2024-08-09 16:54:20,983 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:54:23,445 - INFO - Entered link into Fast Notepad
+2024-08-09 16:54:29,978 - INFO - Entered link into Fast Notepad
+2024-08-09 16:54:39,384 - INFO - Clicked on the link URL
+2024-08-09 16:54:41,306 - INFO - Clicked on the link URL
+2024-08-09 16:55:19,456 - WARNING - LIVE element not found
+2024-08-09 16:55:19,486 - INFO - Task status is 4, breaking the loop
+2024-08-09 16:55:19,486 - INFO - Task completed successfully
+2024-08-09 16:55:19,944 - INFO - Response sent
+2024-08-09 16:55:34,019 - WARNING - LIVE element not found
+2024-08-09 16:55:34,036 - INFO - Task status is 4, breaking the loop
+2024-08-09 16:55:34,036 - INFO - Task completed successfully
+2024-08-09 16:55:34,712 - INFO - Response sent
+2024-08-09 16:55:51,412 - INFO - Input data parsed
+2024-08-09 16:55:51,412 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:55:51,437 - INFO - Input data parsed
+2024-08-09 16:55:51,437 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:56:00,560 - INFO - Entered link into Fast Notepad
+2024-08-09 16:56:03,123 - INFO - Entered link into Fast Notepad
+2024-08-09 16:56:09,933 - INFO - Clicked on the link URL
+2024-08-09 16:56:11,568 - INFO - Clicked on the link URL
+2024-08-09 16:56:50,226 - WARNING - LIVE element not found
+2024-08-09 16:56:50,462 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 16:56:50,462 - INFO - Starting process for link: https://www.tiktok.com/@realfood.id/live
+2024-08-09 16:56:52,373 - WARNING - LIVE element not found
+2024-08-09 16:56:52,755 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-09 16:56:52,755 - INFO - Starting process for link: https://www.tiktok.com/@realfood.id/live
+2024-08-09 16:56:59,397 - INFO - Entered link into Fast Notepad
+2024-08-09 16:57:04,481 - INFO - Entered link into Fast Notepad
+2024-08-09 16:57:07,641 - INFO - Clicked on the link URL
+2024-08-09 16:57:12,877 - INFO - Clicked on the link URL
+2024-08-09 16:57:47,961 - WARNING - LIVE element not found
+2024-08-09 16:57:48,179 - INFO - Finished processing link: https://www.tiktok.com/@realfood.id/live
+2024-08-09 16:57:48,179 - INFO - Task completed successfully
+2024-08-09 16:57:48,293 - INFO - Response sent
+2024-08-09 16:57:51,531 - INFO - Input data parsed
+2024-08-09 16:57:51,532 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:58:00,330 - INFO - Entered link into Fast Notepad
+2024-08-09 16:58:05,483 - WARNING - LIVE element not found
+2024-08-09 16:58:05,854 - INFO - Finished processing link: https://www.tiktok.com/@realfood.id/live
+2024-08-09 16:58:05,854 - INFO - Task completed successfully
+2024-08-09 16:58:06,212 - INFO - Response sent
+2024-08-09 16:58:10,631 - INFO - Input data parsed
+2024-08-09 16:58:10,631 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 16:58:19,972 - INFO - Clicked on the link URL
+2024-08-09 16:58:22,239 - INFO - Entered link into Fast Notepad
+2024-08-09 16:58:30,637 - INFO - Clicked on the link URL
+2024-08-09 16:59:22,447 - INFO - Live element clicked
+2024-08-09 16:59:32,061 - INFO - Live element clicked
+2024-08-09 17:00:06,014 - INFO - LIVE element found and clicked
+2024-08-09 17:00:06,092 - INFO - Tap Like performed, total likes: 1
+2024-08-09 17:00:06,447 - INFO - Tap Like performed, total likes: 2
+2024-08-09 17:00:06,809 - INFO - Tap Like performed, total likes: 3
+2024-08-09 17:00:07,168 - INFO - Tap Like performed, total likes: 4
+2024-08-09 17:00:07,509 - INFO - Tap Like performed, total likes: 5
+2024-08-09 17:00:07,865 - INFO - Tap Like performed, total likes: 6
+2024-08-09 17:00:08,225 - INFO - Tap Like performed, total likes: 7
+2024-08-09 17:00:08,580 - INFO - Tap Like performed, total likes: 8
+2024-08-09 17:00:08,938 - INFO - Tap Like performed, total likes: 9
+2024-08-09 17:00:09,292 - INFO - Tap Like performed, total likes: 10
+2024-08-09 17:00:09,660 - INFO - Tap Like performed, total likes: 11
+2024-08-09 17:00:10,027 - INFO - Tap Like performed, total likes: 12
+2024-08-09 17:00:10,372 - INFO - Tap Like performed, total likes: 13
+2024-08-09 17:00:10,724 - INFO - Tap Like performed, total likes: 14
+2024-08-09 17:00:11,093 - INFO - Tap Like performed, total likes: 15
+2024-08-09 17:00:11,456 - INFO - Tap Like performed, total likes: 16
+2024-08-09 17:00:11,823 - INFO - Tap Like performed, total likes: 17
+2024-08-09 17:00:12,177 - INFO - Tap Like performed, total likes: 18
+2024-08-09 17:00:12,535 - INFO - Tap Like performed, total likes: 19
+2024-08-09 17:00:12,890 - INFO - Tap Like performed, total likes: 20
+2024-08-09 17:00:13,237 - INFO - Tap Like performed, total likes: 21
+2024-08-09 17:00:13,590 - INFO - Tap Like performed, total likes: 22
+2024-08-09 17:00:13,956 - INFO - Tap Like performed, total likes: 23
+2024-08-09 17:00:14,305 - INFO - Tap Like performed, total likes: 24
+2024-08-09 17:00:14,661 - INFO - Tap Like performed, total likes: 25
+2024-08-09 17:00:15,014 - INFO - Tap Like performed, total likes: 26
+2024-08-09 17:00:15,384 - INFO - Tap Like performed, total likes: 27
+2024-08-09 17:00:15,619 - INFO - LIVE element found and clicked
+2024-08-09 17:00:15,726 - INFO - Tap Like performed, total likes: 1
+2024-08-09 17:00:15,734 - INFO - Tap Like performed, total likes: 28
+2024-08-09 17:00:16,090 - INFO - Tap Like performed, total likes: 29
+2024-08-09 17:00:16,094 - INFO - Tap Like performed, total likes: 2
+2024-08-09 17:00:16,450 - INFO - Tap Like performed, total likes: 3
+2024-08-09 17:00:16,459 - INFO - Tap Like performed, total likes: 30
+2024-08-09 17:00:16,800 - INFO - Tap Like performed, total likes: 4
+2024-08-09 17:00:16,838 - INFO - Tap Like performed, total likes: 31
+2024-08-09 17:00:17,152 - INFO - Tap Like performed, total likes: 5
+2024-08-09 17:00:17,200 - INFO - Tap Like performed, total likes: 32
+2024-08-09 17:00:17,515 - INFO - Tap Like performed, total likes: 6
+2024-08-09 17:00:17,553 - INFO - Tap Like performed, total likes: 33
+2024-08-09 17:00:17,881 - INFO - Tap Like performed, total likes: 7
+2024-08-09 17:00:17,904 - INFO - Tap Like performed, total likes: 34
+2024-08-09 17:00:18,232 - INFO - Tap Like performed, total likes: 8
+2024-08-09 17:00:18,261 - INFO - Tap Like performed, total likes: 35
+2024-08-09 17:00:18,602 - INFO - Tap Like performed, total likes: 9
+2024-08-09 17:00:18,622 - INFO - Tap Like performed, total likes: 36
+2024-08-09 17:00:18,958 - INFO - Tap Like performed, total likes: 10
+2024-08-09 17:00:18,976 - INFO - Tap Like performed, total likes: 37
+2024-08-09 17:00:19,324 - INFO - Tap Like performed, total likes: 11
+2024-08-09 17:00:19,344 - INFO - Tap Like performed, total likes: 38
+2024-08-09 17:00:19,676 - INFO - Tap Like performed, total likes: 12
+2024-08-09 17:00:19,703 - INFO - Tap Like performed, total likes: 39
+2024-08-09 17:00:20,041 - INFO - Tap Like performed, total likes: 13
+2024-08-09 17:00:20,062 - INFO - Tap Like performed, total likes: 40
+2024-08-09 17:00:20,403 - INFO - Tap Like performed, total likes: 14
+2024-08-09 17:00:20,425 - INFO - Tap Like performed, total likes: 41
+2024-08-09 17:00:20,760 - INFO - Tap Like performed, total likes: 15
+2024-08-09 17:00:20,785 - INFO - Tap Like performed, total likes: 42
+2024-08-09 17:00:21,121 - INFO - Tap Like performed, total likes: 16
+2024-08-09 17:00:21,145 - INFO - Tap Like performed, total likes: 43
+2024-08-09 17:00:21,481 - INFO - Tap Like performed, total likes: 17
+2024-08-09 17:00:21,497 - INFO - Tap Like performed, total likes: 44
+2024-08-09 17:00:21,834 - INFO - Tap Like performed, total likes: 18
+2024-08-09 17:00:21,865 - INFO - Tap Like performed, total likes: 45
+2024-08-09 17:00:22,179 - INFO - Tap Like performed, total likes: 19
+2024-08-09 17:00:22,224 - INFO - Tap Like performed, total likes: 46
+2024-08-09 17:00:22,530 - INFO - Tap Like performed, total likes: 20
+2024-08-09 17:00:22,592 - INFO - Tap Like performed, total likes: 47
+2024-08-09 17:00:22,883 - INFO - Tap Like performed, total likes: 21
+2024-08-09 17:00:22,957 - INFO - Tap Like performed, total likes: 48
+2024-08-09 17:00:23,244 - INFO - Tap Like performed, total likes: 22
+2024-08-09 17:00:23,324 - INFO - Tap Like performed, total likes: 49
+2024-08-09 17:00:23,600 - INFO - Tap Like performed, total likes: 23
+2024-08-09 17:00:23,701 - INFO - Tap Like performed, total likes: 50
+2024-08-09 17:00:23,955 - INFO - Tap Like performed, total likes: 24
+2024-08-09 17:00:24,057 - INFO - Tap Like performed, total likes: 51
+2024-08-09 17:00:24,312 - INFO - Tap Like performed, total likes: 25
+2024-08-09 17:00:24,418 - INFO - Tap Like performed, total likes: 52
+2024-08-09 17:00:24,664 - INFO - Tap Like performed, total likes: 26
+2024-08-09 17:00:24,791 - INFO - Tap Like performed, total likes: 53
+2024-08-09 17:00:25,021 - INFO - Tap Like performed, total likes: 27
+2024-08-09 17:00:25,142 - INFO - Tap Like performed, total likes: 54
+2024-08-09 17:00:25,380 - INFO - Tap Like performed, total likes: 28
+2024-08-09 17:00:25,508 - INFO - Tap Like performed, total likes: 55
+2024-08-09 17:00:25,743 - INFO - Tap Like performed, total likes: 29
+2024-08-09 17:00:25,864 - INFO - Tap Like performed, total likes: 56
+2024-08-09 17:00:26,094 - INFO - Tap Like performed, total likes: 30
+2024-08-09 17:00:26,226 - INFO - Tap Like performed, total likes: 57
+2024-08-09 17:00:26,445 - INFO - Tap Like performed, total likes: 31
+2024-08-09 17:00:26,586 - INFO - Tap Like performed, total likes: 58
+2024-08-09 17:00:26,794 - INFO - Tap Like performed, total likes: 32
+2024-08-09 17:00:26,948 - INFO - Tap Like performed, total likes: 59
+2024-08-09 17:00:27,156 - INFO - Tap Like performed, total likes: 33
+2024-08-09 17:00:27,303 - INFO - Tap Like performed, total likes: 60
+2024-08-09 17:00:27,512 - INFO - Tap Like performed, total likes: 34
+2024-08-09 17:00:27,667 - INFO - Tap Like performed, total likes: 61
+2024-08-09 17:00:27,873 - INFO - Tap Like performed, total likes: 35
+2024-08-09 17:00:28,033 - INFO - Tap Like performed, total likes: 62
+2024-08-09 17:00:28,230 - INFO - Tap Like performed, total likes: 36
+2024-08-09 17:00:28,390 - INFO - Tap Like performed, total likes: 63
+2024-08-09 17:00:28,582 - INFO - Tap Like performed, total likes: 37
+2024-08-09 17:00:28,744 - INFO - Tap Like performed, total likes: 64
+2024-08-09 17:00:28,938 - INFO - Tap Like performed, total likes: 38
+2024-08-09 17:00:29,104 - INFO - Tap Like performed, total likes: 65
+2024-08-09 17:00:29,302 - INFO - Tap Like performed, total likes: 39
+2024-08-09 17:00:29,455 - INFO - Tap Like performed, total likes: 66
+2024-08-09 17:00:29,666 - INFO - Tap Like performed, total likes: 40
+2024-08-09 17:00:29,800 - INFO - Tap Like performed, total likes: 67
+2024-08-09 17:00:30,016 - INFO - Tap Like performed, total likes: 41
+2024-08-09 17:00:30,152 - INFO - Tap Like performed, total likes: 68
+2024-08-09 17:00:30,366 - INFO - Tap Like performed, total likes: 42
+2024-08-09 17:00:30,513 - INFO - Tap Like performed, total likes: 69
+2024-08-09 17:00:30,717 - INFO - Tap Like performed, total likes: 43
+2024-08-09 17:00:30,872 - INFO - Tap Like performed, total likes: 70
+2024-08-09 17:00:31,069 - INFO - Tap Like performed, total likes: 44
+2024-08-09 17:00:31,224 - INFO - Tap Like performed, total likes: 71
+2024-08-09 17:00:31,416 - INFO - Tap Like performed, total likes: 45
+2024-08-09 17:00:31,598 - INFO - Tap Like performed, total likes: 72
+2024-08-09 17:00:31,774 - INFO - Tap Like performed, total likes: 46
+2024-08-09 17:00:31,966 - INFO - Tap Like performed, total likes: 73
+2024-08-09 17:00:32,131 - INFO - Tap Like performed, total likes: 47
+2024-08-09 17:00:32,331 - INFO - Tap Like performed, total likes: 74
+2024-08-09 17:00:32,476 - INFO - Tap Like performed, total likes: 48
+2024-08-09 17:00:32,686 - INFO - Tap Like performed, total likes: 75
+2024-08-09 17:00:32,834 - INFO - Tap Like performed, total likes: 49
+2024-08-09 17:00:33,036 - INFO - Tap Like performed, total likes: 76
+2024-08-09 17:00:33,188 - INFO - Tap Like performed, total likes: 50
+2024-08-09 17:00:33,390 - INFO - Tap Like performed, total likes: 77
+2024-08-09 17:00:33,549 - INFO - Tap Like performed, total likes: 51
+2024-08-09 17:00:33,755 - INFO - Tap Like performed, total likes: 78
+2024-08-09 17:00:33,905 - INFO - Tap Like performed, total likes: 52
+2024-08-09 17:00:34,156 - INFO - Tap Like performed, total likes: 79
+2024-08-09 17:00:34,252 - INFO - Tap Like performed, total likes: 53
+2024-08-09 17:00:34,526 - INFO - Tap Like performed, total likes: 80
+2024-08-09 17:00:34,618 - INFO - Tap Like performed, total likes: 54
+2024-08-09 17:00:34,870 - INFO - Tap Like performed, total likes: 81
+2024-08-09 17:00:34,980 - INFO - Tap Like performed, total likes: 55
+2024-08-09 17:00:35,235 - INFO - Tap Like performed, total likes: 82
+2024-08-09 17:00:35,336 - INFO - Tap Like performed, total likes: 56
+2024-08-09 17:00:35,599 - INFO - Tap Like performed, total likes: 83
+2024-08-09 17:00:35,698 - INFO - Tap Like performed, total likes: 57
+2024-08-09 17:00:35,964 - INFO - Tap Like performed, total likes: 84
+2024-08-09 17:00:36,055 - INFO - Tap Like performed, total likes: 58
+2024-08-09 17:00:36,337 - INFO - Tap Like performed, total likes: 85
+2024-08-09 17:00:36,399 - INFO - Tap Like performed, total likes: 59
+2024-08-09 17:00:36,701 - INFO - Tap Like performed, total likes: 86
+2024-08-09 17:00:36,745 - INFO - Tap Like performed, total likes: 60
+2024-08-09 17:00:37,071 - INFO - Tap Like performed, total likes: 87
+2024-08-09 17:00:37,103 - INFO - Tap Like performed, total likes: 61
+2024-08-09 17:00:37,435 - INFO - Tap Like performed, total likes: 88
+2024-08-09 17:00:37,461 - INFO - Tap Like performed, total likes: 62
+2024-08-09 17:00:37,787 - INFO - Tap Like performed, total likes: 89
+2024-08-09 17:00:37,834 - INFO - Tap Like performed, total likes: 63
+2024-08-09 17:00:38,159 - INFO - Tap Like performed, total likes: 90
+2024-08-09 17:00:38,188 - INFO - Tap Like performed, total likes: 64
+2024-08-09 17:00:38,525 - INFO - Tap Like performed, total likes: 91
+2024-08-09 17:00:38,543 - INFO - Tap Like performed, total likes: 65
+2024-08-09 17:00:38,872 - INFO - Tap Like performed, total likes: 92
+2024-08-09 17:00:38,891 - INFO - Tap Like performed, total likes: 66
+2024-08-09 17:00:39,244 - INFO - Tap Like performed, total likes: 93
+2024-08-09 17:00:39,244 - INFO - Tap Like performed, total likes: 67
+2024-08-09 17:00:39,588 - INFO - Tap Like performed, total likes: 68
+2024-08-09 17:00:39,602 - INFO - Tap Like performed, total likes: 94
+2024-08-09 17:00:39,946 - INFO - Tap Like performed, total likes: 69
+2024-08-09 17:00:39,960 - INFO - Tap Like performed, total likes: 95
+2024-08-09 17:00:40,292 - INFO - Tap Like performed, total likes: 70
+2024-08-09 17:00:40,302 - INFO - Tap Like performed, total likes: 96
+2024-08-09 17:00:40,642 - INFO - Tap Like performed, total likes: 71
+2024-08-09 17:00:40,656 - INFO - Tap Like performed, total likes: 97
+2024-08-09 17:00:41,000 - INFO - Tap Like performed, total likes: 72
+2024-08-09 17:00:41,018 - INFO - Tap Like performed, total likes: 98
+2024-08-09 17:00:41,364 - INFO - Tap Like performed, total likes: 73
+2024-08-09 17:00:41,374 - INFO - Tap Like performed, total likes: 99
+2024-08-09 17:00:41,720 - INFO - Tap Like performed, total likes: 74
+2024-08-09 17:00:41,738 - INFO - Tap Like performed, total likes: 100
+2024-08-09 17:00:42,068 - INFO - Tap Like performed, total likes: 75
+2024-08-09 17:00:42,433 - INFO - Tap Like performed, total likes: 76
+2024-08-09 17:00:42,769 - INFO - Element with text "Beri Komentar" found
+2024-08-09 17:00:42,792 - INFO - Tap Like performed, total likes: 77
+2024-08-09 17:00:42,811 - INFO - Tap Like performed, total likes: 101
+2024-08-09 17:00:43,144 - INFO - Tap Like performed, total likes: 78
+2024-08-09 17:00:43,168 - INFO - Tap Like performed, total likes: 102
+2024-08-09 17:00:43,532 - INFO - Tap Like performed, total likes: 103
+2024-08-09 17:00:43,658 - INFO - Tap Like performed, total likes: 79
+2024-08-09 17:00:43,891 - INFO - Tap Like performed, total likes: 104
+2024-08-09 17:00:44,081 - INFO - Tap Like performed, total likes: 80
+2024-08-09 17:00:44,239 - INFO - Tap Like performed, total likes: 105
+2024-08-09 17:00:44,431 - INFO - Tap Like performed, total likes: 81
+2024-08-09 17:00:44,603 - INFO - Tap Like performed, total likes: 106
+2024-08-09 17:00:44,790 - INFO - Tap Like performed, total likes: 82
+2024-08-09 17:00:44,964 - INFO - Tap Like performed, total likes: 107
+2024-08-09 17:00:45,145 - INFO - Tap Like performed, total likes: 83
+2024-08-09 17:00:45,330 - INFO - Tap Like performed, total likes: 108
+2024-08-09 17:00:45,495 - INFO - Tap Like performed, total likes: 84
+2024-08-09 17:00:45,690 - INFO - Tap Like performed, total likes: 109
+2024-08-09 17:00:45,855 - INFO - Tap Like performed, total likes: 85
+2024-08-09 17:00:46,050 - INFO - Tap Like performed, total likes: 110
+2024-08-09 17:00:46,203 - INFO - Tap Like performed, total likes: 86
+2024-08-09 17:00:46,406 - INFO - Tap Like performed, total likes: 111
+2024-08-09 17:00:46,552 - INFO - Tap Like performed, total likes: 87
+2024-08-09 17:00:46,779 - INFO - Tap Like performed, total likes: 112
+2024-08-09 17:00:46,908 - INFO - Tap Like performed, total likes: 88
+2024-08-09 17:00:47,129 - INFO - Tap Like performed, total likes: 113
+2024-08-09 17:00:47,275 - INFO - Tap Like performed, total likes: 89
+2024-08-09 17:00:47,473 - INFO - Tap Like performed, total likes: 114
+2024-08-09 17:00:47,624 - INFO - Tap Like performed, total likes: 90
+2024-08-09 17:00:47,822 - INFO - Tap Like performed, total likes: 115
+2024-08-09 17:00:47,971 - INFO - Tap Like performed, total likes: 91
+2024-08-09 17:00:48,182 - INFO - Tap Like performed, total likes: 116
+2024-08-09 17:00:48,334 - INFO - Tap Like performed, total likes: 92
+2024-08-09 17:00:48,533 - INFO - Tap Like performed, total likes: 117
+2024-08-09 17:00:48,700 - INFO - Tap Like performed, total likes: 93
+2024-08-09 17:00:48,878 - INFO - Tap Like performed, total likes: 118
+2024-08-09 17:00:49,050 - INFO - Tap Like performed, total likes: 94
+2024-08-09 17:00:49,245 - INFO - Tap Like performed, total likes: 119
+2024-08-09 17:00:49,417 - INFO - Tap Like performed, total likes: 95
+2024-08-09 17:00:49,598 - INFO - Tap Like performed, total likes: 120
+2024-08-09 17:00:49,782 - INFO - Tap Like performed, total likes: 96
+2024-08-09 17:00:49,955 - INFO - Tap Like performed, total likes: 121
+2024-08-09 17:00:50,131 - INFO - Tap Like performed, total likes: 97
+2024-08-09 17:00:50,309 - INFO - Tap Like performed, total likes: 122
+2024-08-09 17:00:50,493 - INFO - Tap Like performed, total likes: 98
+2024-08-09 17:00:50,658 - INFO - Tap Like performed, total likes: 123
+2024-08-09 17:00:50,845 - INFO - Tap Like performed, total likes: 99
+2024-08-09 17:00:51,006 - INFO - Tap Like performed, total likes: 124
+2024-08-09 17:00:51,197 - INFO - Tap Like performed, total likes: 100
+2024-08-09 17:00:51,365 - INFO - Tap Like performed, total likes: 125
+2024-08-09 17:00:51,724 - INFO - Tap Like performed, total likes: 126
+2024-08-09 17:00:52,089 - INFO - Tap Like performed, total likes: 127
+2024-08-09 17:00:52,460 - INFO - Tap Like performed, total likes: 128
+2024-08-09 17:00:52,813 - INFO - Tap Like performed, total likes: 129
+2024-08-09 17:00:53,177 - INFO - Tap Like performed, total likes: 130
+2024-08-09 17:00:53,540 - INFO - Tap Like performed, total likes: 131
+2024-08-09 17:00:53,891 - INFO - Tap Like performed, total likes: 132
+2024-08-09 17:00:54,259 - INFO - Tap Like performed, total likes: 133
+2024-08-09 17:00:54,437 - INFO - Element with text "Beri Komentar" found
+2024-08-09 17:00:54,488 - INFO - Tap Like performed, total likes: 101
+2024-08-09 17:00:54,613 - INFO - Tap Like performed, total likes: 134
+2024-08-09 17:00:54,849 - INFO - Tap Like performed, total likes: 102
+2024-08-09 17:00:54,965 - INFO - Tap Like performed, total likes: 135
+2024-08-09 17:00:55,204 - INFO - Tap Like performed, total likes: 103
+2024-08-09 17:00:55,322 - INFO - Tap Like performed, total likes: 136
+2024-08-09 17:00:55,573 - INFO - Tap Like performed, total likes: 104
+2024-08-09 17:00:55,681 - INFO - Tap Like performed, total likes: 137
+2024-08-09 17:00:55,926 - INFO - Tap Like performed, total likes: 105
+2024-08-09 17:00:56,041 - INFO - Tap Like performed, total likes: 138
+2024-08-09 17:00:56,286 - INFO - Tap Like performed, total likes: 106
+2024-08-09 17:00:56,389 - INFO - Tap Like performed, total likes: 139
+2024-08-09 17:00:56,643 - INFO - Tap Like performed, total likes: 107
+2024-08-09 17:00:56,748 - INFO - Tap Like performed, total likes: 140
+2024-08-09 17:00:57,001 - INFO - Tap Like performed, total likes: 108
+2024-08-09 17:00:57,114 - INFO - Tap Like performed, total likes: 141
+2024-08-09 17:00:57,351 - INFO - Tap Like performed, total likes: 109
+2024-08-09 17:00:57,478 - INFO - Tap Like performed, total likes: 142
+2024-08-09 17:00:57,712 - INFO - Tap Like performed, total likes: 110
+2024-08-09 17:00:57,847 - INFO - Tap Like performed, total likes: 143
+2024-08-09 17:00:58,060 - INFO - Tap Like performed, total likes: 111
+2024-08-09 17:00:58,207 - INFO - Tap Like performed, total likes: 144
+2024-08-09 17:00:58,408 - INFO - Tap Like performed, total likes: 112
+2024-08-09 17:00:58,569 - INFO - Tap Like performed, total likes: 145
+2024-08-09 17:00:58,757 - INFO - Tap Like performed, total likes: 113
+2024-08-09 17:00:58,930 - INFO - Tap Like performed, total likes: 146
+2024-08-09 17:00:59,123 - INFO - Tap Like performed, total likes: 114
+2024-08-09 17:00:59,296 - INFO - Tap Like performed, total likes: 147
+2024-08-09 17:00:59,480 - INFO - Tap Like performed, total likes: 115
+2024-08-09 17:00:59,653 - INFO - Tap Like performed, total likes: 148
+2024-08-09 17:00:59,839 - INFO - Tap Like performed, total likes: 116
+2024-08-09 17:01:00,016 - INFO - Tap Like performed, total likes: 149
+2024-08-09 17:01:00,186 - INFO - Tap Like performed, total likes: 117
+2024-08-09 17:01:00,377 - INFO - Tap Like performed, total likes: 150
+2024-08-09 17:01:00,545 - INFO - Tap Like performed, total likes: 118
+2024-08-09 17:01:00,731 - INFO - Tap Like performed, total likes: 151
+2024-08-09 17:01:00,893 - INFO - Tap Like performed, total likes: 119
+2024-08-09 17:01:01,076 - INFO - Tap Like performed, total likes: 152
+2024-08-09 17:01:01,252 - INFO - Tap Like performed, total likes: 120
+2024-08-09 17:01:01,422 - INFO - Tap Like performed, total likes: 153
+2024-08-09 17:01:01,603 - INFO - Tap Like performed, total likes: 121
+2024-08-09 17:01:01,809 - INFO - Tap Like performed, total likes: 154
+2024-08-09 17:01:01,962 - INFO - Tap Like performed, total likes: 122
+2024-08-09 17:01:02,162 - INFO - Tap Like performed, total likes: 155
+2024-08-09 17:01:02,325 - INFO - Tap Like performed, total likes: 123
+2024-08-09 17:01:02,525 - INFO - Tap Like performed, total likes: 156
+2024-08-09 17:01:02,677 - INFO - Tap Like performed, total likes: 124
+2024-08-09 17:01:02,878 - INFO - Tap Like performed, total likes: 157
+2024-08-09 17:01:03,032 - INFO - Tap Like performed, total likes: 125
+2024-08-09 17:01:03,235 - INFO - Tap Like performed, total likes: 158
+2024-08-09 17:01:03,398 - INFO - Tap Like performed, total likes: 126
+2024-08-09 17:01:03,599 - INFO - Tap Like performed, total likes: 159
+2024-08-09 17:01:03,756 - INFO - Tap Like performed, total likes: 127
+2024-08-09 17:01:03,958 - INFO - Tap Like performed, total likes: 160
+2024-08-09 17:01:04,118 - INFO - Tap Like performed, total likes: 128
+2024-08-09 17:01:04,315 - INFO - Tap Like performed, total likes: 161
+2024-08-09 17:01:04,479 - INFO - Tap Like performed, total likes: 129
+2024-08-09 17:01:04,668 - INFO - Tap Like performed, total likes: 162
+2024-08-09 17:01:04,846 - INFO - Tap Like performed, total likes: 130
+2024-08-09 17:01:05,019 - INFO - Tap Like performed, total likes: 163
+2024-08-09 17:01:05,208 - INFO - Tap Like performed, total likes: 131
+2024-08-09 17:01:05,378 - INFO - Tap Like performed, total likes: 164
+2024-08-09 17:01:05,559 - INFO - Tap Like performed, total likes: 132
+2024-08-09 17:01:05,741 - INFO - Tap Like performed, total likes: 165
+2024-08-09 17:01:05,917 - INFO - Tap Like performed, total likes: 133
+2024-08-09 17:01:06,101 - INFO - Tap Like performed, total likes: 166
+2024-08-09 17:01:06,273 - INFO - Tap Like performed, total likes: 134
+2024-08-09 17:01:06,466 - INFO - Tap Like performed, total likes: 167
+2024-08-09 17:01:06,619 - INFO - Tap Like performed, total likes: 135
+2024-08-09 17:01:06,823 - INFO - Tap Like performed, total likes: 168
+2024-08-09 17:01:06,966 - INFO - Tap Like performed, total likes: 136
+2024-08-09 17:01:07,207 - INFO - Tap Like performed, total likes: 169
+2024-08-09 17:01:07,320 - INFO - Tap Like performed, total likes: 137
+2024-08-09 17:01:07,566 - INFO - Tap Like performed, total likes: 170
+2024-08-09 17:01:07,668 - INFO - Tap Like performed, total likes: 138
+2024-08-09 17:01:07,930 - INFO - Tap Like performed, total likes: 171
+2024-08-09 17:01:08,019 - INFO - Tap Like performed, total likes: 139
+2024-08-09 17:01:08,289 - INFO - Tap Like performed, total likes: 172
+2024-08-09 17:01:08,367 - INFO - Tap Like performed, total likes: 140
+2024-08-09 17:01:08,658 - INFO - Tap Like performed, total likes: 173
+2024-08-09 17:01:08,713 - INFO - Tap Like performed, total likes: 141
+2024-08-09 17:01:09,019 - INFO - Tap Like performed, total likes: 174
+2024-08-09 17:01:09,057 - INFO - Tap Like performed, total likes: 142
+2024-08-09 17:01:09,357 - INFO - Tap Like performed, total likes: 175
+2024-08-09 17:01:09,409 - INFO - Tap Like performed, total likes: 143
+2024-08-09 17:01:09,709 - INFO - Tap Like performed, total likes: 176
+2024-08-09 17:01:09,775 - INFO - Tap Like performed, total likes: 144
+2024-08-09 17:01:10,069 - INFO - Tap Like performed, total likes: 177
+2024-08-09 17:01:10,142 - INFO - Tap Like performed, total likes: 145
+2024-08-09 17:01:10,441 - INFO - Tap Like performed, total likes: 178
+2024-08-09 17:01:10,512 - INFO - Tap Like performed, total likes: 146
+2024-08-09 17:01:10,798 - INFO - Tap Like performed, total likes: 179
+2024-08-09 17:01:10,866 - INFO - Tap Like performed, total likes: 147
+2024-08-09 17:01:11,156 - INFO - Tap Like performed, total likes: 180
+2024-08-09 17:01:11,228 - INFO - Tap Like performed, total likes: 148
+2024-08-09 17:01:11,508 - INFO - Tap Like performed, total likes: 181
+2024-08-09 17:01:11,572 - INFO - Tap Like performed, total likes: 149
+2024-08-09 17:01:11,861 - INFO - Tap Like performed, total likes: 182
+2024-08-09 17:01:11,930 - INFO - Tap Like performed, total likes: 150
+2024-08-09 17:01:12,213 - INFO - Tap Like performed, total likes: 183
+2024-08-09 17:01:12,283 - INFO - Tap Like performed, total likes: 151
+2024-08-09 17:01:12,572 - INFO - Tap Like performed, total likes: 184
+2024-08-09 17:01:12,650 - INFO - Tap Like performed, total likes: 152
+2024-08-09 17:01:12,917 - INFO - Tap Like performed, total likes: 185
+2024-08-09 17:01:12,999 - INFO - Tap Like performed, total likes: 153
+2024-08-09 17:01:13,272 - INFO - Tap Like performed, total likes: 186
+2024-08-09 17:01:13,343 - INFO - Tap Like performed, total likes: 154
+2024-08-09 17:01:13,632 - INFO - Tap Like performed, total likes: 187
+2024-08-09 17:01:13,700 - INFO - Tap Like performed, total likes: 155
+2024-08-09 17:01:13,989 - INFO - Tap Like performed, total likes: 188
+2024-08-09 17:01:14,064 - INFO - Tap Like performed, total likes: 156
+2024-08-09 17:01:14,353 - INFO - Tap Like performed, total likes: 189
+2024-08-09 17:01:14,417 - INFO - Tap Like performed, total likes: 157
+2024-08-09 17:01:14,711 - INFO - Tap Like performed, total likes: 190
+2024-08-09 17:01:14,782 - INFO - Tap Like performed, total likes: 158
+2024-08-09 17:01:15,063 - INFO - Tap Like performed, total likes: 191
+2024-08-09 17:01:15,137 - INFO - Tap Like performed, total likes: 159
+2024-08-09 17:01:15,414 - INFO - Tap Like performed, total likes: 192
+2024-08-09 17:01:15,496 - INFO - Tap Like performed, total likes: 160
+2024-08-09 17:01:15,774 - INFO - Tap Like performed, total likes: 193
+2024-08-09 17:01:15,844 - INFO - Tap Like performed, total likes: 161
+2024-08-09 17:01:16,127 - INFO - Tap Like performed, total likes: 194
+2024-08-09 17:01:16,195 - INFO - Tap Like performed, total likes: 162
+2024-08-09 17:01:16,492 - INFO - Tap Like performed, total likes: 195
+2024-08-09 17:01:16,541 - INFO - Tap Like performed, total likes: 163
+2024-08-09 17:01:16,858 - INFO - Tap Like performed, total likes: 196
+2024-08-09 17:01:16,896 - INFO - Tap Like performed, total likes: 164
+2024-08-09 17:01:17,225 - INFO - Tap Like performed, total likes: 197
+2024-08-09 17:01:17,253 - INFO - Tap Like performed, total likes: 165
+2024-08-09 17:01:17,581 - INFO - Tap Like performed, total likes: 198
+2024-08-09 17:01:17,607 - INFO - Tap Like performed, total likes: 166
+2024-08-09 17:01:17,937 - INFO - Tap Like performed, total likes: 199
+2024-08-09 17:01:17,961 - INFO - Tap Like performed, total likes: 167
+2024-08-09 17:01:18,291 - INFO - Tap Like performed, total likes: 200
+2024-08-09 17:01:18,323 - INFO - Tap Like performed, total likes: 168
+2024-08-09 17:01:18,675 - INFO - Tap Like performed, total likes: 169
+2024-08-09 17:01:19,038 - INFO - Tap Like performed, total likes: 170
+2024-08-09 17:01:19,394 - INFO - Tap Like performed, total likes: 171
+2024-08-09 17:01:19,404 - INFO - Element with text "Beri Komentar" found
+2024-08-09 17:01:19,427 - INFO - Task status is 4, breaking the loop
+2024-08-09 17:01:19,427 - INFO - Task completed successfully
+2024-08-09 17:01:19,742 - INFO - Tap Like performed, total likes: 172
+2024-08-09 17:01:20,030 - INFO - Response sent
+2024-08-09 17:01:20,100 - INFO - Tap Like performed, total likes: 173
+2024-08-09 17:01:20,454 - INFO - Tap Like performed, total likes: 174
+2024-08-09 17:01:20,811 - INFO - Tap Like performed, total likes: 175
+2024-08-09 17:01:21,164 - INFO - Tap Like performed, total likes: 176
+2024-08-09 17:01:21,507 - INFO - Tap Like performed, total likes: 177
+2024-08-09 17:01:21,864 - INFO - Tap Like performed, total likes: 178
+2024-08-09 17:01:22,230 - INFO - Tap Like performed, total likes: 179
+2024-08-09 17:01:22,592 - INFO - Tap Like performed, total likes: 180
+2024-08-09 17:01:22,946 - INFO - Tap Like performed, total likes: 181
+2024-08-09 17:01:23,296 - INFO - Tap Like performed, total likes: 182
+2024-08-09 17:01:23,658 - INFO - Tap Like performed, total likes: 183
+2024-08-09 17:01:24,011 - INFO - Tap Like performed, total likes: 184
+2024-08-09 17:01:24,374 - INFO - Tap Like performed, total likes: 185
+2024-08-09 17:01:24,726 - INFO - Tap Like performed, total likes: 186
+2024-08-09 17:01:25,077 - INFO - Tap Like performed, total likes: 187
+2024-08-09 17:01:25,422 - INFO - Tap Like performed, total likes: 188
+2024-08-09 17:01:25,779 - INFO - Tap Like performed, total likes: 189
+2024-08-09 17:01:26,139 - INFO - Tap Like performed, total likes: 190
+2024-08-09 17:01:26,494 - INFO - Tap Like performed, total likes: 191
+2024-08-09 17:01:26,854 - INFO - Tap Like performed, total likes: 192
+2024-08-09 17:01:27,211 - INFO - Tap Like performed, total likes: 193
+2024-08-09 17:01:27,561 - INFO - Tap Like performed, total likes: 194
+2024-08-09 17:01:27,913 - INFO - Tap Like performed, total likes: 195
+2024-08-09 17:01:28,274 - INFO - Tap Like performed, total likes: 196
+2024-08-09 17:01:28,615 - INFO - Tap Like performed, total likes: 197
+2024-08-09 17:01:28,976 - INFO - Tap Like performed, total likes: 198
+2024-08-09 17:01:29,329 - INFO - Tap Like performed, total likes: 199
+2024-08-09 17:01:29,685 - INFO - Tap Like performed, total likes: 200
+2024-08-09 17:01:32,777 - INFO - Element with text "Beri Komentar" found
+2024-08-09 17:01:32,792 - INFO - Task status is 4, breaking the loop
+2024-08-09 17:01:32,792 - INFO - Task completed successfully
+2024-08-09 17:01:33,757 - INFO - Response sent
+2024-08-09 17:18:10,740 - INFO - Input data parsed
+2024-08-09 17:18:10,741 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 17:18:11,475 - INFO - Input data parsed
+2024-08-09 17:18:11,475 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-09 17:18:19,969 - INFO - Entered link into Fast Notepad
+2024-08-09 17:18:21,706 - INFO - Entered link into Fast Notepad
+2024-08-09 17:18:30,115 - INFO - Clicked on the link URL
+2024-08-09 17:18:30,495 - INFO - Clicked on the link URL
+2024-08-09 17:19:31,651 - INFO - Live element clicked
+2024-08-09 17:19:32,970 - INFO - Live element clicked
+2024-08-09 17:19:46,302 - ERROR - Error occurred: Message: An unknown server-side error occurred while processing the command. Original error: Could not proxy command to the remote server. Original error: socket hang up
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: Could not proxy command to the remote server. Original error: socket hang up
+    at UIA2Proxy.command (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/jsonwp-proxy/proxy.js:274:13)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at AndroidUiautomator2Driver.helpers.doFindElementOrEls (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-uiautomator2-driver/lib/commands/find.js:32:12)
+    at doFind (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-android-driver/lib/commands/find.js:36:17)
+    at wrappedCondFn (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/basedriver/commands/timeout.js:151:12)
+    at spin (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/asyncbox/lib/asyncbox.js:138:20)
+    at waitForCondition (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/asyncbox/lib/asyncbox.js:155:10)
+    at AndroidUiautomator2Driver.implicitWaitForCondition (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/basedriver/commands/timeout.js:153:10)
+    at AndroidUiautomator2Driver.findElOrEls (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-android-driver/lib/commands/find.js:60:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/basedriver/commands/find.js:33:12)
+    at AndroidUiautomator2Driver.findElement (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/basedriver/commands/find.js:53:10)
+Traceback (most recent call last):
+  File "/home/rajab/laravel/myproject/techtok-fastapi/live_view_shopee.py", line 78, in main
+    wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("LIVE")'))).click()
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/support/wait.py", line 86, in until
+    value = method(self._driver)
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/support/expected_conditions.py", line 82, in _predicate
+    return driver.find_element(*locator)
+  File "/home/rajab/.local/lib/python3.10/site-packages/appium/webdriver/webdriver.py", line 409, in find_element
+    return self.execute(RemoteCommand.FIND_ELEMENT, {'using': by, 'value': value})['value']
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/webdriver.py", line 346, in execute
+    self.error_handler.check_response(response)
+  File "/home/rajab/.local/lib/python3.10/site-packages/appium/webdriver/errorhandler.py", line 122, in check_response
+    raise exception_class(msg=message, stacktrace=format_stacktrace(stacktrace))
+selenium.common.exceptions.WebDriverException: Message: An unknown server-side error occurred while processing the command. Original error: Could not proxy command to the remote server. Original error: socket hang up
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: Could not proxy command to the remote server. Original error: socket hang up
+    at UIA2Proxy.command (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/jsonwp-proxy/proxy.js:274:13)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at AndroidUiautomator2Driver.helpers.doFindElementOrEls (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-uiautomator2-driver/lib/commands/find.js:32:12)
+    at doFind (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-android-driver/lib/commands/find.js:36:17)
+    at wrappedCondFn (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/basedriver/commands/timeout.js:151:12)
+    at spin (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/asyncbox/lib/asyncbox.js:138:20)
+    at waitForCondition (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/asyncbox/lib/asyncbox.js:155:10)
+    at AndroidUiautomator2Driver.implicitWaitForCondition (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/basedriver/commands/timeout.js:153:10)
+    at AndroidUiautomator2Driver.findElOrEls (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-android-driver/lib/commands/find.js:60:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/basedriver/commands/find.js:33:12)
+    at AndroidUiautomator2Driver.findElement (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/basedriver/commands/find.js:53:10)
+
+2024-08-09 17:19:47,376 - INFO - Response sent
+2024-08-09 17:20:23,881 - INFO - LIVE element found and clicked
+2024-08-09 17:20:23,965 - INFO - Tap Like performed, total likes: 1
+2024-08-09 17:20:24,323 - INFO - Tap Like performed, total likes: 2
+2024-08-09 17:20:24,697 - INFO - Tap Like performed, total likes: 3
+2024-08-09 17:20:25,087 - INFO - Tap Like performed, total likes: 4
+2024-08-09 17:20:25,449 - INFO - Tap Like performed, total likes: 5
+2024-08-09 17:20:25,812 - INFO - Tap Like performed, total likes: 6
+2024-08-09 17:20:26,177 - INFO - Tap Like performed, total likes: 7
+2024-08-09 17:20:26,540 - INFO - Tap Like performed, total likes: 8
+2024-08-09 17:20:26,912 - INFO - Tap Like performed, total likes: 9
+2024-08-09 17:20:27,294 - INFO - Tap Like performed, total likes: 10
+2024-08-09 17:20:27,642 - INFO - Tap Like performed, total likes: 11
+2024-08-09 17:20:28,013 - INFO - Tap Like performed, total likes: 12
+2024-08-09 17:20:28,353 - INFO - Tap Like performed, total likes: 13
+2024-08-09 17:20:28,710 - INFO - Tap Like performed, total likes: 14
+2024-08-09 17:20:29,068 - INFO - Tap Like performed, total likes: 15
+2024-08-09 17:20:29,418 - INFO - Tap Like performed, total likes: 16
+2024-08-09 17:20:29,772 - INFO - Tap Like performed, total likes: 17
+2024-08-09 17:20:30,113 - INFO - Tap Like performed, total likes: 18
+2024-08-09 17:20:30,480 - INFO - Tap Like performed, total likes: 19
+2024-08-09 17:20:30,854 - INFO - Tap Like performed, total likes: 20
+2024-08-09 17:20:31,230 - INFO - Tap Like performed, total likes: 21
+2024-08-09 17:20:31,606 - INFO - Tap Like performed, total likes: 22
+2024-08-09 17:20:31,965 - INFO - Tap Like performed, total likes: 23
+2024-08-09 17:20:32,336 - INFO - Tap Like performed, total likes: 24
+2024-08-09 17:20:32,710 - INFO - Tap Like performed, total likes: 25
+2024-08-09 17:20:33,078 - INFO - Tap Like performed, total likes: 26
+2024-08-09 17:20:33,443 - INFO - Tap Like performed, total likes: 27
+2024-08-09 17:20:33,818 - INFO - Tap Like performed, total likes: 28
+2024-08-09 17:20:34,190 - INFO - Tap Like performed, total likes: 29
+2024-08-09 17:20:34,552 - INFO - Tap Like performed, total likes: 30
+2024-08-09 17:20:34,907 - INFO - Tap Like performed, total likes: 31
+2024-08-09 17:20:35,263 - INFO - Tap Like performed, total likes: 32
+2024-08-09 17:20:35,621 - INFO - Tap Like performed, total likes: 33
+2024-08-09 17:20:35,975 - INFO - Tap Like performed, total likes: 34
+2024-08-09 17:20:36,335 - INFO - Tap Like performed, total likes: 35
+2024-08-09 17:20:36,693 - INFO - Tap Like performed, total likes: 36
+2024-08-09 17:20:37,051 - INFO - Tap Like performed, total likes: 37
+2024-08-09 17:20:37,413 - INFO - Tap Like performed, total likes: 38
+2024-08-09 17:20:37,775 - INFO - Tap Like performed, total likes: 39
+2024-08-09 17:20:38,128 - INFO - Tap Like performed, total likes: 40
+2024-08-09 17:20:38,477 - INFO - Tap Like performed, total likes: 41
+2024-08-09 17:20:38,844 - INFO - Tap Like performed, total likes: 42
+2024-08-09 17:20:39,207 - INFO - Tap Like performed, total likes: 43
+2024-08-09 17:20:39,568 - INFO - Tap Like performed, total likes: 44
+2024-08-09 17:20:39,936 - INFO - Tap Like performed, total likes: 45
+2024-08-09 17:20:40,287 - INFO - Tap Like performed, total likes: 46
+2024-08-09 17:20:40,661 - INFO - Tap Like performed, total likes: 47
+2024-08-09 17:20:41,016 - INFO - Tap Like performed, total likes: 48
+2024-08-09 17:20:41,381 - INFO - Tap Like performed, total likes: 49
+2024-08-09 17:20:41,737 - INFO - Tap Like performed, total likes: 50
+2024-08-09 17:20:42,085 - INFO - Tap Like performed, total likes: 51
+2024-08-09 17:20:42,451 - INFO - Tap Like performed, total likes: 52
+2024-08-09 17:20:42,814 - INFO - Tap Like performed, total likes: 53
+2024-08-09 17:20:43,185 - INFO - Tap Like performed, total likes: 54
+2024-08-09 17:20:43,553 - INFO - Tap Like performed, total likes: 55
+2024-08-09 17:20:43,918 - INFO - Tap Like performed, total likes: 56
+2024-08-09 17:20:44,278 - INFO - Tap Like performed, total likes: 57
+2024-08-09 17:20:44,693 - INFO - Tap Like performed, total likes: 58
+2024-08-09 17:20:45,055 - INFO - Tap Like performed, total likes: 59
+2024-08-09 17:20:45,424 - INFO - Tap Like performed, total likes: 60
+2024-08-09 17:20:45,774 - INFO - Tap Like performed, total likes: 61
+2024-08-09 17:20:46,133 - INFO - Tap Like performed, total likes: 62
+2024-08-09 17:20:46,479 - INFO - Tap Like performed, total likes: 63
+2024-08-09 17:20:46,844 - INFO - Tap Like performed, total likes: 64
+2024-08-09 17:20:47,206 - INFO - Tap Like performed, total likes: 65
+2024-08-09 17:20:47,571 - INFO - Tap Like performed, total likes: 66
+2024-08-09 17:20:47,923 - INFO - Tap Like performed, total likes: 67
+2024-08-09 17:20:48,279 - INFO - Tap Like performed, total likes: 68
+2024-08-09 17:20:48,635 - INFO - Tap Like performed, total likes: 69
+2024-08-09 17:20:48,999 - INFO - Tap Like performed, total likes: 70
+2024-08-09 17:20:49,361 - INFO - Tap Like performed, total likes: 71
+2024-08-09 17:20:49,723 - INFO - Tap Like performed, total likes: 72
+2024-08-09 17:20:50,080 - INFO - Tap Like performed, total likes: 73
+2024-08-09 17:20:50,430 - INFO - Tap Like performed, total likes: 74
+2024-08-09 17:20:50,779 - INFO - Tap Like performed, total likes: 75
+2024-08-09 17:20:51,136 - INFO - Tap Like performed, total likes: 76
+2024-08-09 17:20:51,479 - INFO - Tap Like performed, total likes: 77
+2024-08-09 17:20:51,839 - INFO - Tap Like performed, total likes: 78
+2024-08-09 17:20:52,184 - INFO - Tap Like performed, total likes: 79
+2024-08-09 17:20:52,549 - INFO - Tap Like performed, total likes: 80
+2024-08-09 17:20:52,917 - INFO - Tap Like performed, total likes: 81
+2024-08-09 17:20:53,268 - INFO - Tap Like performed, total likes: 82
+2024-08-09 17:20:53,619 - INFO - Tap Like performed, total likes: 83
+2024-08-09 17:20:53,991 - INFO - Tap Like performed, total likes: 84
+2024-08-09 17:20:54,358 - INFO - Tap Like performed, total likes: 85
+2024-08-09 17:20:54,715 - INFO - Tap Like performed, total likes: 86
+2024-08-09 17:20:55,081 - INFO - Tap Like performed, total likes: 87
+2024-08-09 17:20:55,452 - INFO - Tap Like performed, total likes: 88
+2024-08-09 17:20:55,826 - INFO - Tap Like performed, total likes: 89
+2024-08-09 17:20:56,178 - INFO - Tap Like performed, total likes: 90
+2024-08-09 17:20:56,540 - INFO - Tap Like performed, total likes: 91
+2024-08-09 17:20:56,896 - INFO - Tap Like performed, total likes: 92
+2024-08-09 17:20:57,260 - INFO - Tap Like performed, total likes: 93
+2024-08-09 17:20:57,620 - INFO - Tap Like performed, total likes: 94
+2024-08-09 17:20:57,970 - INFO - Tap Like performed, total likes: 95
+2024-08-09 17:20:58,332 - INFO - Tap Like performed, total likes: 96
+2024-08-09 17:20:58,683 - INFO - Tap Like performed, total likes: 97
+2024-08-09 17:20:59,050 - INFO - Tap Like performed, total likes: 98
+2024-08-09 17:20:59,419 - INFO - Tap Like performed, total likes: 99
+2024-08-09 17:20:59,791 - INFO - Tap Like performed, total likes: 100
+2024-08-09 17:21:01,905 - INFO - Element with text "Beri Komentar" found
+2024-08-09 17:21:01,947 - INFO - Tap Like performed, total likes: 101
+2024-08-09 17:21:02,308 - INFO - Tap Like performed, total likes: 102
+2024-08-09 17:21:02,656 - INFO - Tap Like performed, total likes: 103
+2024-08-09 17:21:03,012 - INFO - Tap Like performed, total likes: 104
+2024-08-09 17:21:03,371 - INFO - Tap Like performed, total likes: 105
+2024-08-09 17:21:03,736 - INFO - Tap Like performed, total likes: 106
+2024-08-09 17:21:04,099 - INFO - Tap Like performed, total likes: 107
+2024-08-09 17:21:04,449 - INFO - Tap Like performed, total likes: 108
+2024-08-09 17:21:04,810 - INFO - Tap Like performed, total likes: 109
+2024-08-09 17:21:05,164 - INFO - Tap Like performed, total likes: 110
+2024-08-09 17:21:05,518 - INFO - Tap Like performed, total likes: 111
+2024-08-09 17:21:05,862 - INFO - Tap Like performed, total likes: 112
+2024-08-09 17:21:06,212 - INFO - Tap Like performed, total likes: 113
+2024-08-09 17:21:06,571 - INFO - Tap Like performed, total likes: 114
+2024-08-09 17:21:06,924 - INFO - Tap Like performed, total likes: 115
+2024-08-09 17:21:07,290 - INFO - Tap Like performed, total likes: 116
+2024-08-09 17:21:07,644 - INFO - Tap Like performed, total likes: 117
+2024-08-09 17:21:08,012 - INFO - Tap Like performed, total likes: 118
+2024-08-09 17:21:08,363 - INFO - Tap Like performed, total likes: 119
+2024-08-09 17:21:08,731 - INFO - Tap Like performed, total likes: 120
+2024-08-09 17:21:09,094 - INFO - Tap Like performed, total likes: 121
+2024-08-09 17:21:09,462 - INFO - Tap Like performed, total likes: 122
+2024-08-09 17:21:09,817 - INFO - Tap Like performed, total likes: 123
+2024-08-09 17:21:10,169 - INFO - Tap Like performed, total likes: 124
+2024-08-09 17:21:10,510 - INFO - Tap Like performed, total likes: 125
+2024-08-09 17:21:10,861 - INFO - Tap Like performed, total likes: 126
+2024-08-09 17:21:11,219 - INFO - Tap Like performed, total likes: 127
+2024-08-09 17:21:11,580 - INFO - Tap Like performed, total likes: 128
+2024-08-09 17:21:11,948 - INFO - Tap Like performed, total likes: 129
+2024-08-09 17:21:12,309 - INFO - Tap Like performed, total likes: 130
+2024-08-09 17:21:12,676 - INFO - Tap Like performed, total likes: 131
+2024-08-09 17:21:13,035 - INFO - Tap Like performed, total likes: 132
+2024-08-09 17:21:13,403 - INFO - Tap Like performed, total likes: 133
+2024-08-09 17:21:13,760 - INFO - Tap Like performed, total likes: 134
+2024-08-09 17:21:14,101 - INFO - Tap Like performed, total likes: 135
+2024-08-09 17:21:14,454 - INFO - Tap Like performed, total likes: 136
+2024-08-09 17:21:14,821 - INFO - Tap Like performed, total likes: 137
+2024-08-09 17:21:15,176 - INFO - Tap Like performed, total likes: 138
+2024-08-09 17:21:15,539 - INFO - Tap Like performed, total likes: 139
+2024-08-09 17:21:15,896 - INFO - Tap Like performed, total likes: 140
+2024-08-09 17:21:16,252 - INFO - Tap Like performed, total likes: 141
+2024-08-09 17:21:16,616 - INFO - Tap Like performed, total likes: 142
+2024-08-09 17:21:16,976 - INFO - Tap Like performed, total likes: 143
+2024-08-09 17:21:17,320 - INFO - Tap Like performed, total likes: 144
+2024-08-09 17:21:17,683 - INFO - Tap Like performed, total likes: 145
+2024-08-09 17:21:18,039 - INFO - Tap Like performed, total likes: 146
+2024-08-09 17:21:18,403 - INFO - Tap Like performed, total likes: 147
+2024-08-09 17:21:18,748 - INFO - Tap Like performed, total likes: 148
+2024-08-09 17:21:19,121 - INFO - Tap Like performed, total likes: 149
+2024-08-09 17:21:19,467 - INFO - Tap Like performed, total likes: 150
+2024-08-09 17:21:19,824 - INFO - Tap Like performed, total likes: 151
+2024-08-09 17:21:20,188 - INFO - Tap Like performed, total likes: 152
+2024-08-09 17:21:20,544 - INFO - Tap Like performed, total likes: 153
+2024-08-09 17:21:20,892 - INFO - Tap Like performed, total likes: 154
+2024-08-09 17:21:21,245 - INFO - Tap Like performed, total likes: 155
+2024-08-09 17:21:21,610 - INFO - Tap Like performed, total likes: 156
+2024-08-09 17:21:21,971 - INFO - Tap Like performed, total likes: 157
+2024-08-09 17:21:22,329 - INFO - Tap Like performed, total likes: 158
+2024-08-09 17:21:22,689 - INFO - Tap Like performed, total likes: 159
+2024-08-09 17:21:23,062 - INFO - Tap Like performed, total likes: 160
+2024-08-09 17:21:23,417 - INFO - Tap Like performed, total likes: 161
+2024-08-09 17:21:23,782 - INFO - Tap Like performed, total likes: 162
+2024-08-09 17:21:24,140 - INFO - Tap Like performed, total likes: 163
+2024-08-09 17:21:24,502 - INFO - Tap Like performed, total likes: 164
+2024-08-09 17:21:24,858 - INFO - Tap Like performed, total likes: 165
+2024-08-09 17:21:25,220 - INFO - Tap Like performed, total likes: 166
+2024-08-09 17:21:25,590 - INFO - Tap Like performed, total likes: 167
+2024-08-09 17:21:25,959 - INFO - Tap Like performed, total likes: 168
+2024-08-09 17:21:26,314 - INFO - Tap Like performed, total likes: 169
+2024-08-09 17:21:26,679 - INFO - Tap Like performed, total likes: 170
+2024-08-09 17:21:27,033 - INFO - Tap Like performed, total likes: 171
+2024-08-09 17:21:27,379 - INFO - Tap Like performed, total likes: 172
+2024-08-09 17:21:27,729 - INFO - Tap Like performed, total likes: 173
+2024-08-09 17:21:28,082 - INFO - Tap Like performed, total likes: 174
+2024-08-09 17:21:28,442 - INFO - Tap Like performed, total likes: 175
+2024-08-09 17:21:28,814 - INFO - Tap Like performed, total likes: 176
+2024-08-09 17:21:29,184 - INFO - Tap Like performed, total likes: 177
+2024-08-09 17:21:29,526 - INFO - Tap Like performed, total likes: 178
+2024-08-09 17:21:29,876 - INFO - Tap Like performed, total likes: 179
+2024-08-09 17:21:30,243 - INFO - Tap Like performed, total likes: 180
+2024-08-09 17:21:30,603 - INFO - Tap Like performed, total likes: 181
+2024-08-09 17:21:30,956 - INFO - Tap Like performed, total likes: 182
+2024-08-09 17:21:31,306 - INFO - Tap Like performed, total likes: 183
+2024-08-09 17:21:31,662 - INFO - Tap Like performed, total likes: 184
+2024-08-09 17:21:32,003 - INFO - Tap Like performed, total likes: 185
+2024-08-09 17:21:32,368 - INFO - Tap Like performed, total likes: 186
+2024-08-09 17:21:32,734 - INFO - Tap Like performed, total likes: 187
+2024-08-09 17:21:33,094 - INFO - Tap Like performed, total likes: 188
+2024-08-09 17:21:33,447 - INFO - Tap Like performed, total likes: 189
+2024-08-09 17:21:33,817 - INFO - Tap Like performed, total likes: 190
+2024-08-09 17:21:34,185 - INFO - Tap Like performed, total likes: 191
+2024-08-09 17:21:34,541 - INFO - Tap Like performed, total likes: 192
+2024-08-09 17:21:34,901 - INFO - Tap Like performed, total likes: 193
+2024-08-09 17:21:35,277 - INFO - Tap Like performed, total likes: 194
+2024-08-09 17:21:35,634 - INFO - Tap Like performed, total likes: 195
+2024-08-09 17:21:35,994 - INFO - Tap Like performed, total likes: 196
+2024-08-09 17:21:36,357 - INFO - Tap Like performed, total likes: 197
+2024-08-09 17:21:36,712 - INFO - Tap Like performed, total likes: 198
+2024-08-09 17:21:37,074 - INFO - Tap Like performed, total likes: 199
+2024-08-09 17:21:37,427 - INFO - Tap Like performed, total likes: 200
+2024-08-09 17:21:38,615 - INFO - Element with text "Beri Komentar" found
+2024-08-09 17:21:38,650 - INFO - Task status is 4, breaking the loop
+2024-08-09 17:21:38,650 - INFO - Task completed successfully
+2024-08-09 17:21:39,129 - INFO - Response sent
+2024-08-10 01:44:52,723 - INFO - Input data parsed
+2024-08-10 01:44:52,723 - INFO - Input data parsed
+2024-08-10 01:44:52,724 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-10 01:44:52,725 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-10 01:45:58,260 - ERROR - Error occurred: Message: An unknown server-side error occurred while processing the command. Original error: Error getting device API level. Original error: Error executing adbExec. Original error: 'Command '/usr/lib/android-sdk/platform-tools/adb -P 5037 -s jnci7libsceexsuc shell getprop ro.build.version.sdk' timed out after 20000ms'. Try to increase the 20000ms adb execution timeout represented by 'adbExecTimeout' capability
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: Error getting device API level. Original error: Error executing adbExec. Original error: 'Command '/usr/lib/android-sdk/platform-tools/adb -P 5037 -s jnci7libsceexsuc shell getprop ro.build.version.sdk' timed out after 20000ms'. Try to increase the 20000ms adb execution timeout represented by 'adbExecTimeout' capability
+    at getResponseForW3CError (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/errors.js:804:9)
+    at asyncHandler (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/protocol.js:380:37)
+Traceback (most recent call last):
+  File "/home/rajab/laravel/myproject/techtok-fastapi/live_view_shopee.py", line 56, in main
+    driver = webdriver.Remote(f"http://localhost:{appium_port}/wd/hub", desired_caps)
+  File "/home/rajab/.local/lib/python3.10/site-packages/appium/webdriver/webdriver.py", line 257, in __init__
+    super().__init__(
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/webdriver.py", line 206, in __init__
+    self.start_session(capabilities)
+  File "/home/rajab/.local/lib/python3.10/site-packages/appium/webdriver/webdriver.py", line 346, in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/webdriver.py", line 346, in execute
+    self.error_handler.check_response(response)
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/errorhandler.py", line 245, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.WebDriverException: Message: An unknown server-side error occurred while processing the command. Original error: Error getting device API level. Original error: Error executing adbExec. Original error: 'Command '/usr/lib/android-sdk/platform-tools/adb -P 5037 -s jnci7libsceexsuc shell getprop ro.build.version.sdk' timed out after 20000ms'. Try to increase the 20000ms adb execution timeout represented by 'adbExecTimeout' capability
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: Error getting device API level. Original error: Error executing adbExec. Original error: 'Command '/usr/lib/android-sdk/platform-tools/adb -P 5037 -s jnci7libsceexsuc shell getprop ro.build.version.sdk' timed out after 20000ms'. Try to increase the 20000ms adb execution timeout represented by 'adbExecTimeout' capability
+    at getResponseForW3CError (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/errors.js:804:9)
+    at asyncHandler (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/protocol.js:380:37)
+
+2024-08-10 01:46:18,332 - ERROR - Error occurred: Message: An unknown server-side error occurred while processing the command. Original error: Error getting device API level. Original error: Error executing adbExec. Original error: 'Command '/usr/lib/android-sdk/platform-tools/adb -P 5037 -s gujzealrpvaanfe6 shell getprop ro.build.version.sdk' timed out after 20000ms'. Try to increase the 20000ms adb execution timeout represented by 'adbExecTimeout' capability
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: Error getting device API level. Original error: Error executing adbExec. Original error: 'Command '/usr/lib/android-sdk/platform-tools/adb -P 5037 -s gujzealrpvaanfe6 shell getprop ro.build.version.sdk' timed out after 20000ms'. Try to increase the 20000ms adb execution timeout represented by 'adbExecTimeout' capability
+    at getResponseForW3CError (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/errors.js:804:9)
+    at asyncHandler (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/protocol.js:380:37)
+Traceback (most recent call last):
+  File "/home/rajab/laravel/myproject/techtok-fastapi/live_view_shopee.py", line 56, in main
+    driver = webdriver.Remote(f"http://localhost:{appium_port}/wd/hub", desired_caps)
+  File "/home/rajab/.local/lib/python3.10/site-packages/appium/webdriver/webdriver.py", line 257, in __init__
+    super().__init__(
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/webdriver.py", line 206, in __init__
+    self.start_session(capabilities)
+  File "/home/rajab/.local/lib/python3.10/site-packages/appium/webdriver/webdriver.py", line 346, in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/webdriver.py", line 346, in execute
+    self.error_handler.check_response(response)
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/errorhandler.py", line 245, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.WebDriverException: Message: An unknown server-side error occurred while processing the command. Original error: Error getting device API level. Original error: Error executing adbExec. Original error: 'Command '/usr/lib/android-sdk/platform-tools/adb -P 5037 -s gujzealrpvaanfe6 shell getprop ro.build.version.sdk' timed out after 20000ms'. Try to increase the 20000ms adb execution timeout represented by 'adbExecTimeout' capability
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: Error getting device API level. Original error: Error executing adbExec. Original error: 'Command '/usr/lib/android-sdk/platform-tools/adb -P 5037 -s gujzealrpvaanfe6 shell getprop ro.build.version.sdk' timed out after 20000ms'. Try to increase the 20000ms adb execution timeout represented by 'adbExecTimeout' capability
+    at getResponseForW3CError (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/errors.js:804:9)
+    at asyncHandler (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/protocol.js:380:37)
+
+2024-08-10 01:47:58,993 - INFO - Input data parsed
+2024-08-10 01:47:58,994 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-10 01:47:58,996 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fe50c301ff0>: Failed to establish a new connection: [Errno 111] Connection refused')': /wd/hub/session
+2024-08-10 01:47:58,996 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fe50c302200>: Failed to establish a new connection: [Errno 111] Connection refused')': /wd/hub/session
+2024-08-10 01:47:58,997 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fe50c3023b0>: Failed to establish a new connection: [Errno 111] Connection refused')': /wd/hub/session
+2024-08-10 01:47:59,000 - INFO - Input data parsed
+2024-08-10 01:47:59,000 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-10 01:47:59,002 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f34e0325ff0>: Failed to establish a new connection: [Errno 111] Connection refused')': /wd/hub/session
+2024-08-10 01:47:59,003 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f34e0326200>: Failed to establish a new connection: [Errno 111] Connection refused')': /wd/hub/session
+2024-08-10 01:47:59,003 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f34e03263b0>: Failed to establish a new connection: [Errno 111] Connection refused')': /wd/hub/session
+2024-08-10 01:47:59,015 - ERROR - Error occurred: HTTPConnectionPool(host='localhost', port=5742): Max retries exceeded with url: /wd/hub/session (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fe50c302560>: Failed to establish a new connection: [Errno 111] Connection refused'))
+Traceback (most recent call last):
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/connection.py", line 203, in _new_conn
+    sock = connection.create_connection(
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 790, in urlopen
+    response = self._make_request(
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 496, in _make_request
+    conn.request(
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/connection.py", line 395, in request
+    self.endheaders()
+  File "/usr/lib/python3.10/http/client.py", line 1278, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.10/http/client.py", line 1038, in _send_output
+    self.send(msg)
+  File "/usr/lib/python3.10/http/client.py", line 976, in send
+    self.connect()
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/connection.py", line 243, in connect
+    self.sock = self._new_conn()
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/connection.py", line 218, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object at 0x7fe50c302560>: Failed to establish a new connection: [Errno 111] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/rajab/laravel/myproject/techtok-fastapi/live_view_shopee.py", line 56, in main
+    driver = webdriver.Remote(f"http://localhost:{appium_port}/wd/hub", desired_caps)
+  File "/home/rajab/.local/lib/python3.10/site-packages/appium/webdriver/webdriver.py", line 257, in __init__
+    super().__init__(
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/webdriver.py", line 206, in __init__
+    self.start_session(capabilities)
+  File "/home/rajab/.local/lib/python3.10/site-packages/appium/webdriver/webdriver.py", line 346, in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/webdriver.py", line 344, in execute
+    response = self.command_executor.execute(driver_command, params)
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/remote_connection.py", line 290, in execute
+    return self._request(command_info[0], url, body=data)
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/remote_connection.py", line 311, in _request
+    response = self._conn.request(method, url, body=body, headers=headers)
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/_request_methods.py", line 118, in request
+    return self.request_encode_body(
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/_request_methods.py", line 217, in request_encode_body
+    return self.urlopen(method, url, **extra_kw)
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/poolmanager.py", line 444, in urlopen
+    response = conn.urlopen(method, u.request_uri, **kw)
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 874, in urlopen
+    return self.urlopen(
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 874, in urlopen
+    return self.urlopen(
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 874, in urlopen
+    return self.urlopen(
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 844, in urlopen
+    retries = retries.increment(
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/util/retry.py", line 515, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='localhost', port=5742): Max retries exceeded with url: /wd/hub/session (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fe50c302560>: Failed to establish a new connection: [Errno 111] Connection refused'))
+
+2024-08-10 01:47:59,015 - ERROR - Error occurred: HTTPConnectionPool(host='localhost', port=5732): Max retries exceeded with url: /wd/hub/session (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f34e0326560>: Failed to establish a new connection: [Errno 111] Connection refused'))
+Traceback (most recent call last):
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/connection.py", line 203, in _new_conn
+    sock = connection.create_connection(
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 790, in urlopen
+    response = self._make_request(
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 496, in _make_request
+    conn.request(
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/connection.py", line 395, in request
+    self.endheaders()
+  File "/usr/lib/python3.10/http/client.py", line 1278, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.10/http/client.py", line 1038, in _send_output
+    self.send(msg)
+  File "/usr/lib/python3.10/http/client.py", line 976, in send
+    self.connect()
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/connection.py", line 243, in connect
+    self.sock = self._new_conn()
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/connection.py", line 218, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object at 0x7f34e0326560>: Failed to establish a new connection: [Errno 111] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/rajab/laravel/myproject/techtok-fastapi/live_view_shopee.py", line 56, in main
+    driver = webdriver.Remote(f"http://localhost:{appium_port}/wd/hub", desired_caps)
+  File "/home/rajab/.local/lib/python3.10/site-packages/appium/webdriver/webdriver.py", line 257, in __init__
+    super().__init__(
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/webdriver.py", line 206, in __init__
+    self.start_session(capabilities)
+  File "/home/rajab/.local/lib/python3.10/site-packages/appium/webdriver/webdriver.py", line 346, in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/webdriver.py", line 344, in execute
+    response = self.command_executor.execute(driver_command, params)
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/remote_connection.py", line 290, in execute
+    return self._request(command_info[0], url, body=data)
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/remote_connection.py", line 311, in _request
+    response = self._conn.request(method, url, body=body, headers=headers)
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/_request_methods.py", line 118, in request
+    return self.request_encode_body(
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/_request_methods.py", line 217, in request_encode_body
+    return self.urlopen(method, url, **extra_kw)
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/poolmanager.py", line 444, in urlopen
+    response = conn.urlopen(method, u.request_uri, **kw)
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 874, in urlopen
+    return self.urlopen(
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 874, in urlopen
+    return self.urlopen(
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 874, in urlopen
+    return self.urlopen(
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 844, in urlopen
+    retries = retries.increment(
+  File "/home/rajab/.local/lib/python3.10/site-packages/urllib3/util/retry.py", line 515, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='localhost', port=5732): Max retries exceeded with url: /wd/hub/session (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f34e0326560>: Failed to establish a new connection: [Errno 111] Connection refused'))
+
+2024-08-10 02:56:53,756 - INFO - Input data parsed
+2024-08-10 02:56:53,756 - INFO - Input data parsed
+2024-08-10 02:56:53,756 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-10 02:56:53,757 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-10 02:57:04,437 - ERROR - Error occurred: Message: An unknown server-side error occurred while processing the command. Original error: Device gujzealrpvaanfe6 was not in the list of connected devices
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: Device gujzealrpvaanfe6 was not in the list of connected devices
+    at getResponseForW3CError (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/errors.js:804:9)
+    at asyncHandler (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/protocol.js:380:37)
+Traceback (most recent call last):
+  File "/home/rajab/laravel/myproject/techtok-fastapi/live_view_shopee.py", line 56, in main
+    driver = webdriver.Remote(f"http://localhost:{appium_port}/wd/hub", desired_caps)
+  File "/home/rajab/.local/lib/python3.10/site-packages/appium/webdriver/webdriver.py", line 257, in __init__
+    super().__init__(
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/webdriver.py", line 206, in __init__
+    self.start_session(capabilities)
+  File "/home/rajab/.local/lib/python3.10/site-packages/appium/webdriver/webdriver.py", line 346, in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/webdriver.py", line 346, in execute
+    self.error_handler.check_response(response)
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/errorhandler.py", line 245, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.WebDriverException: Message: An unknown server-side error occurred while processing the command. Original error: Device gujzealrpvaanfe6 was not in the list of connected devices
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: Device gujzealrpvaanfe6 was not in the list of connected devices
+    at getResponseForW3CError (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/errors.js:804:9)
+    at asyncHandler (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/protocol.js:380:37)
+
+2024-08-10 02:57:04,451 - INFO - Response sent
+2024-08-10 02:57:04,702 - ERROR - Error occurred: Message: An unknown server-side error occurred while processing the command. Original error: Error getting device API level. Original error: Error executing adbExec. Original error: 'Command '/usr/lib/android-sdk/platform-tools/adb -P 5037 -s jnci7libsceexsuc shell getprop ro.build.version.sdk' exited with code 1'; Command output: error: device still authorizing
+
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: Error getting device API level. Original error: Error executing adbExec. Original error: 'Command '/usr/lib/android-sdk/platform-tools/adb -P 5037 -s jnci7libsceexsuc shell getprop ro.build.version.sdk' exited with code 1'; Command output: error: device still authorizing
+
+    at getResponseForW3CError (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/errors.js:804:9)
+    at asyncHandler (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/protocol.js:380:37)
+Traceback (most recent call last):
+  File "/home/rajab/laravel/myproject/techtok-fastapi/live_view_shopee.py", line 56, in main
+    driver = webdriver.Remote(f"http://localhost:{appium_port}/wd/hub", desired_caps)
+  File "/home/rajab/.local/lib/python3.10/site-packages/appium/webdriver/webdriver.py", line 257, in __init__
+    super().__init__(
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/webdriver.py", line 206, in __init__
+    self.start_session(capabilities)
+  File "/home/rajab/.local/lib/python3.10/site-packages/appium/webdriver/webdriver.py", line 346, in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/webdriver.py", line 346, in execute
+    self.error_handler.check_response(response)
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/errorhandler.py", line 245, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.WebDriverException: Message: An unknown server-side error occurred while processing the command. Original error: Error getting device API level. Original error: Error executing adbExec. Original error: 'Command '/usr/lib/android-sdk/platform-tools/adb -P 5037 -s jnci7libsceexsuc shell getprop ro.build.version.sdk' exited with code 1'; Command output: error: device still authorizing
+
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: Error getting device API level. Original error: Error executing adbExec. Original error: 'Command '/usr/lib/android-sdk/platform-tools/adb -P 5037 -s jnci7libsceexsuc shell getprop ro.build.version.sdk' exited with code 1'; Command output: error: device still authorizing
+
+    at getResponseForW3CError (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/errors.js:804:9)
+    at asyncHandler (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/protocol.js:380:37)
+
+2024-08-10 02:57:04,966 - INFO - Response sent
+2024-08-10 02:57:10,776 - INFO - Input data parsed
+2024-08-10 02:57:10,776 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-10 02:57:10,799 - ERROR - Error occurred: Message: An unknown server-side error occurred while processing the command. Original error: Device gujzealrpvaanfe6 was not in the list of connected devices
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: Device gujzealrpvaanfe6 was not in the list of connected devices
+    at getResponseForW3CError (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/errors.js:804:9)
+    at asyncHandler (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/protocol.js:380:37)
+Traceback (most recent call last):
+  File "/home/rajab/laravel/myproject/techtok-fastapi/live_view_shopee.py", line 56, in main
+    driver = webdriver.Remote(f"http://localhost:{appium_port}/wd/hub", desired_caps)
+  File "/home/rajab/.local/lib/python3.10/site-packages/appium/webdriver/webdriver.py", line 257, in __init__
+    super().__init__(
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/webdriver.py", line 206, in __init__
+    self.start_session(capabilities)
+  File "/home/rajab/.local/lib/python3.10/site-packages/appium/webdriver/webdriver.py", line 346, in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/webdriver.py", line 346, in execute
+    self.error_handler.check_response(response)
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/errorhandler.py", line 245, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.WebDriverException: Message: An unknown server-side error occurred while processing the command. Original error: Device gujzealrpvaanfe6 was not in the list of connected devices
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: Device gujzealrpvaanfe6 was not in the list of connected devices
+    at getResponseForW3CError (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/errors.js:804:9)
+    at asyncHandler (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/protocol.js:380:37)
+
+2024-08-10 02:57:10,810 - INFO - Response sent
+2024-08-10 02:57:11,063 - INFO - Input data parsed
+2024-08-10 02:57:11,063 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-10 02:57:23,282 - INFO - Input data parsed
+2024-08-10 02:57:23,282 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-10 02:57:23,324 - ERROR - Error occurred: Message: An unknown server-side error occurred while processing the command. Original error: Device gujzealrpvaanfe6 was not in the list of connected devices
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: Device gujzealrpvaanfe6 was not in the list of connected devices
+    at getResponseForW3CError (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/errors.js:804:9)
+    at asyncHandler (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/protocol.js:380:37)
+Traceback (most recent call last):
+  File "/home/rajab/laravel/myproject/techtok-fastapi/live_view_shopee.py", line 56, in main
+    driver = webdriver.Remote(f"http://localhost:{appium_port}/wd/hub", desired_caps)
+  File "/home/rajab/.local/lib/python3.10/site-packages/appium/webdriver/webdriver.py", line 257, in __init__
+    super().__init__(
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/webdriver.py", line 206, in __init__
+    self.start_session(capabilities)
+  File "/home/rajab/.local/lib/python3.10/site-packages/appium/webdriver/webdriver.py", line 346, in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/webdriver.py", line 346, in execute
+    self.error_handler.check_response(response)
+  File "/home/rajab/.local/lib/python3.10/site-packages/selenium/webdriver/remote/errorhandler.py", line 245, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.WebDriverException: Message: An unknown server-side error occurred while processing the command. Original error: Device gujzealrpvaanfe6 was not in the list of connected devices
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: Device gujzealrpvaanfe6 was not in the list of connected devices
+    at getResponseForW3CError (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/errors.js:804:9)
+    at asyncHandler (/mnt/c/Users/Muhammad-Rajab-AM/AppData/Roaming/npm/node_modules/appium/node_modules/appium-base-driver/lib/protocol/protocol.js:380:37)
+
+2024-08-10 02:57:23,336 - INFO - Response sent
+2024-08-10 02:57:24,019 - INFO - Entered link into Fast Notepad
+2024-08-10 02:57:32,492 - INFO - Clicked on the link URL
+2024-08-10 02:57:32,627 - INFO - Input data parsed
+2024-08-10 02:57:32,627 - INFO - Starting process for link: https://id.shp.ee/6dqb34k
+2024-08-10 02:57:47,014 - INFO - Entered link into Fast Notepad
+2024-08-10 02:57:57,021 - INFO - Clicked on the link URL
+2024-08-10 02:58:12,627 - WARNING - LIVE element not found
+2024-08-10 02:58:13,159 - INFO - Finished processing link: https://id.shp.ee/6dqb34k
+2024-08-10 02:58:13,159 - INFO - Starting process for link: https://id.shp.ee/xj1ydab
+2024-08-10 02:58:23,367 - INFO - Entered link into Fast Notepad
+2024-08-10 02:58:31,700 - INFO - Clicked on the link URL
+2024-08-10 02:58:37,586 - WARNING - LIVE element not found
+2024-08-10 02:58:37,605 - INFO - Task status is 4, breaking the loop
+2024-08-10 02:58:37,605 - INFO - Task completed successfully
+2024-08-10 02:58:38,097 - INFO - Response sent
+2024-08-10 02:59:11,767 - WARNING - LIVE element not found
+2024-08-10 02:59:11,781 - INFO - Task status is 4, breaking the loop
+2024-08-10 02:59:11,781 - INFO - Task completed successfully
+2024-08-10 02:59:12,471 - INFO - Response sent
