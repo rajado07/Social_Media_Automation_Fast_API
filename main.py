@@ -4,8 +4,12 @@ import json
 import logging
 import asyncio
 import re
+import os
 
 app = FastAPI()
+
+LOG_DIRECTORY = os.path.join(os.path.dirname(__file__), 'log')
+
 
 # Konfigurasi logging
 logging.basicConfig(level=logging.INFO)
@@ -156,3 +160,32 @@ async def reboot_device(request: Request):
     except subprocess.CalledProcessError as e:
         logging.error(f"Failed to reboot device: {e}")
         raise HTTPException(status_code=500, detail=f"Failed to reboot device: {e}")
+    
+
+@app.get("/logs")
+async def get_log_list():
+    """Return the list of log files in the log directory."""
+    try:
+        log_files = [f for f in os.listdir(LOG_DIRECTORY) if os.path.isfile(os.path.join(LOG_DIRECTORY, f))]
+        return log_files
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+    
+
+@app.get("/logs/{log_name}")
+async def get_log_by_name(log_name: str):
+    """Read the contents of a specific log file."""
+    log_file_path = os.path.join(LOG_DIRECTORY, log_name)
+
+    if not os.path.exists(log_file_path):
+        raise HTTPException(status_code=404, detail="Log file not found")
+
+    try:
+        with open(log_file_path, "r") as log_file:
+            # Read all lines in the log file
+            log_content = log_file.readlines()
+            # Return only the last 500 lines
+            log_content = log_content[-500:]
+        return {"log_name": log_name, "content": log_content}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
