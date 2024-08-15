@@ -82,7 +82,8 @@ def main(data):
         except NoSuchElementException:
             logger.warning('No "Follow your friends" button found')
             pass
-
+        
+        live_status = 'online'
         text_comment_ditemukan = True
         comment_coordinates = (524, 2277)  # Default coordinates
 
@@ -94,6 +95,7 @@ def main(data):
                 comment_element = driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Comment")')
                 logger.info('Found "Comment" element')
             except NoSuchElementException:
+                live_status = 'offline'
                 text_comment_ditemukan = False
                 logger.warning('No "Add" or "Comment" element found')
                 comment_element = None
@@ -127,6 +129,7 @@ def main(data):
             "device_name": device_name,
             "task_id": task_id,  # Tambahkan task_id ke dalam respons
             "task_type": "live_comment_single_tiktok",  # Tambahkan task_type ke dalam respons
+            "live_status" : live_status,
             "processed_at": time.strftime("%Y-%m-%d %H:%M:%S"),
             "message": "Success",
         }
@@ -138,6 +141,7 @@ def main(data):
             "device_name": device_name,
             "task_id": task_id,  # Tambahkan task_id ke dalam respons
             "task_type": "live_comment_single_tiktok",  # Tambahkan task_type ke dalam respons
+            "live_status" : live_status,
             "processed_at": time.strftime("%Y-%m-%d %H:%M:%S"),
             "message": f"{str(e)}\n{traceback.format_exc()}"
         }

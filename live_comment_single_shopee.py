@@ -72,7 +72,9 @@ def main(data):
             logger.warning('LIVE element not found')
             live = False
 
+        live_status = 'offline'
         if live:
+            live_status = 'online'
             text_comment_ditemukan = True
             comment_coordinates = (524, 2277)  # Default coordinates
 
@@ -112,6 +114,7 @@ def main(data):
             "device_name": device_name,
             "task_id": task_id,  # Tambahkan task_id ke dalam respons
             "task_type": "live_comment_single_shopee",  # Tambahkan task_type ke dalam respons
+            "live_status" : live_status,
             "processed_at": time.strftime("%Y-%m-%d %H:%M:%S"),
             "message": "Success",
         }
@@ -123,6 +126,7 @@ def main(data):
             "device_name": device_name,
             "task_id": task_id,  # Tambahkan task_id ke dalam respons
             "task_type": "live_comment_single_shopee",  # Tambahkan task_type ke dalam respons
+             "live_status" : live_status,
             "processed_at": time.strftime("%Y-%m-%d %H:%M:%S"),
             "message": f"{str(e)}\n{traceback.format_exc()}"
         }

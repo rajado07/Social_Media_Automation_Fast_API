@@ -133,6 +133,11 @@ def main(data):
                 logger.info(f"{device_name} - Ada tulisan Got it, Berhasil di Close")
             except NoSuchElementException:
                 pass
+            try:
+                driver.find_element(MobileBy.ANDROID_UIAUTOMATOR,'new UiSelector().textContains("Follow your friends")').click()
+                TouchAction(driver).tap(None, 560, 300, 1).perform()
+            except NoSuchElementException:
+                pass
 
             wait.until(EC.presence_of_element_located((MobileBy.XPATH, '//android.widget.ImageView[@content-desc="Like"]'))).click()  # Like Video
             logger.info(f"{device_name} - Berhasil Like Video...")

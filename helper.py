@@ -7,7 +7,7 @@ logger = logging.getLogger(__name__)
 def check_task_status(model_name, task_id):
     try:
         # Ganti URL ini dengan endpoint API Anda, menggunakan model_name secara dinamis
-        api_url = f"http://127.0.0.1:8001/helper/check-task-status/{model_name}/{task_id}"
+        api_url = f"http://192.165.10.107:8088/helper/check-task-status/{model_name}/{task_id}"
         response = requests.get(api_url)
 
         if response.status_code == 200:
