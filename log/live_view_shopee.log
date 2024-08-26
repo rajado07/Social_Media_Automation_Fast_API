@@ -18841,3 +18841,87 @@ UnknownError: An unknown server-side error occurred while processing the command
 2024-08-10 02:59:11,781 - INFO - Task status is 4, breaking the loop
 2024-08-10 02:59:11,781 - INFO - Task completed successfully
 2024-08-10 02:59:12,471 - INFO - Response sent
+2024-08-17 14:42:10,683 - INFO - live_view_shopee - ID : 6 - POC-0017 - Input data parsed
+2024-08-17 14:42:10,683 - INFO - live_view_shopee - ID : 6 - POC-0017 - Starting process for link: https://www.tiktok.com/@skindozeofficial/live
+2024-08-17 14:42:23,268 - INFO - live_view_shopee - ID : 6 - POC-0017 - Navigated and clicked through the app
+2024-08-17 14:43:08,410 - WARNING - live_view_shopee - ID : 6 - POC-0017 - The live stream is currently offline
+2024-08-17 14:43:08,675 - SUCCESS - live_view_shopee - ID : 6 - POC-0017 - Finished processing link: https://www.tiktok.com/@skindozeofficial/live , with total likes 0
+2024-08-17 14:43:08,675 - INFO - live_view_shopee - ID : 6 - POC-0017 - LiveView cycle completed
+2024-08-17 14:43:08,805 - INFO - live_view_shopee - ID : 6 - POC-0017 - Response sent
+2024-08-17 14:43:10,954 - INFO - live_view_shopee - ID : 6 - POC-0017 - Input data parsed
+2024-08-17 14:43:10,954 - INFO - live_view_shopee - ID : 6 - POC-0017 - Starting process for link: https://www.tiktok.com/@skindozeofficial/live
+2024-08-17 14:43:23,545 - INFO - live_view_shopee - ID : 6 - POC-0017 - Navigated and clicked through the app
+2024-08-17 14:44:07,835 - WARNING - live_view_shopee - ID : 6 - POC-0017 - The live stream is currently offline
+2024-08-17 14:44:08,077 - SUCCESS - live_view_shopee - ID : 6 - POC-0017 - Finished processing link: https://www.tiktok.com/@skindozeofficial/live , with total likes 0
+2024-08-17 14:44:08,077 - INFO - live_view_shopee - ID : 6 - POC-0017 - LiveView cycle completed
+2024-08-17 14:44:08,204 - INFO - live_view_shopee - ID : 6 - POC-0017 - Response sent
+2024-08-17 14:44:11,457 - INFO - live_view_shopee - ID : 6 - POC-0017 - Input data parsed
+2024-08-17 14:44:11,457 - INFO - live_view_shopee - ID : 6 - POC-0017 - Starting process for link: https://www.tiktok.com/@skindozeofficial/live
+2024-08-17 14:44:23,465 - INFO - live_view_shopee - ID : 6 - POC-0017 - Navigated and clicked through the app
+2024-08-17 14:45:08,100 - WARNING - live_view_shopee - ID : 6 - POC-0017 - The live stream is currently offline
+2024-08-17 14:45:08,329 - SUCCESS - live_view_shopee - ID : 6 - POC-0017 - Finished processing link: https://www.tiktok.com/@skindozeofficial/live , with total likes 0
+2024-08-17 14:45:08,329 - INFO - live_view_shopee - ID : 6 - POC-0017 - LiveView cycle completed
+2024-08-17 14:45:08,470 - INFO - live_view_shopee - ID : 6 - POC-0017 - Response sent
+2024-08-17 14:45:11,692 - INFO - live_view_shopee - ID : 6 - POC-0017 - Input data parsed
+2024-08-17 14:45:11,692 - INFO - live_view_shopee - ID : 6 - POC-0017 - Starting process for link: https://www.tiktok.com/@skindozeofficial/live
+2024-08-17 14:45:24,755 - INFO - live_view_shopee - ID : 6 - POC-0017 - Navigated and clicked through the app
+2024-08-17 14:46:09,173 - WARNING - live_view_shopee - ID : 6 - POC-0017 - The live stream is currently offline
+2024-08-17 14:46:09,438 - SUCCESS - live_view_shopee - ID : 6 - POC-0017 - Finished processing link: https://www.tiktok.com/@skindozeofficial/live , with total likes 0
+2024-08-17 14:46:09,438 - INFO - live_view_shopee - ID : 6 - POC-0017 - LiveView cycle completed
+2024-08-17 14:46:09,563 - INFO - live_view_shopee - ID : 6 - POC-0017 - Response sent
+2024-08-17 14:46:11,808 - INFO - live_view_shopee - ID : 6 - POC-0017 - Input data parsed
+2024-08-17 14:46:11,808 - INFO - live_view_shopee - ID : 6 - POC-0017 - Starting process for link: https://www.tiktok.com/@skindozeofficial/live
+2024-08-17 14:46:24,716 - INFO - live_view_shopee - ID : 6 - POC-0017 - Navigated and clicked through the app
+2024-08-17 14:47:09,241 - WARNING - live_view_shopee - ID : 6 - POC-0017 - The live stream is currently offline
+2024-08-17 14:47:09,452 - SUCCESS - live_view_shopee - ID : 6 - POC-0017 - Finished processing link: https://www.tiktok.com/@skindozeofficial/live , with total likes 0
+2024-08-17 14:47:09,452 - INFO - live_view_shopee - ID : 6 - POC-0017 - LiveView cycle completed
+2024-08-17 14:47:09,574 - INFO - live_view_shopee - ID : 6 - POC-0017 - Response sent
+2024-08-17 14:47:12,242 - INFO - live_view_shopee - ID : 6 - POC-0017 - Input data parsed
+2024-08-17 14:47:12,242 - INFO - live_view_shopee - ID : 6 - POC-0017 - Starting process for link: https://www.tiktok.com/@skindozeofficial/live
+2024-08-17 14:47:25,987 - INFO - live_view_shopee - ID : 6 - POC-0017 - Navigated and clicked through the app
+2024-08-17 14:48:10,367 - WARNING - live_view_shopee - ID : 6 - POC-0017 - The live stream is currently offline
+2024-08-17 14:48:10,609 - SUCCESS - live_view_shopee - ID : 6 - POC-0017 - Finished processing link: https://www.tiktok.com/@skindozeofficial/live , with total likes 0
+2024-08-17 14:48:10,609 - INFO - live_view_shopee - ID : 6 - POC-0017 - LiveView cycle completed
+2024-08-17 14:48:10,758 - INFO - live_view_shopee - ID : 6 - POC-0017 - Response sent
+2024-08-17 14:48:12,524 - INFO - live_view_shopee - ID : 6 - POC-0017 - Input data parsed
+2024-08-17 14:48:12,524 - INFO - live_view_shopee - ID : 6 - POC-0017 - Starting process for link: https://www.tiktok.com/@skindozeofficial/live
+2024-08-17 14:48:24,722 - INFO - live_view_shopee - ID : 6 - POC-0017 - Navigated and clicked through the app
+2024-08-17 14:49:09,212 - WARNING - live_view_shopee - ID : 6 - POC-0017 - The live stream is currently offline
+2024-08-17 14:49:09,453 - SUCCESS - live_view_shopee - ID : 6 - POC-0017 - Finished processing link: https://www.tiktok.com/@skindozeofficial/live , with total likes 0
+2024-08-17 14:49:09,453 - INFO - live_view_shopee - ID : 6 - POC-0017 - LiveView cycle completed
+2024-08-17 14:49:09,579 - INFO - live_view_shopee - ID : 6 - POC-0017 - Response sent
+2024-08-17 14:49:12,625 - INFO - live_view_shopee - ID : 6 - POC-0017 - Input data parsed
+2024-08-17 14:49:12,625 - INFO - live_view_shopee - ID : 6 - POC-0017 - Starting process for link: https://www.tiktok.com/@skindozeofficial/live
+2024-08-17 14:49:26,030 - INFO - live_view_shopee - ID : 6 - POC-0017 - Navigated and clicked through the app
+2024-08-17 14:50:10,319 - WARNING - live_view_shopee - ID : 6 - POC-0017 - The live stream is currently offline
+2024-08-17 14:50:10,539 - SUCCESS - live_view_shopee - ID : 6 - POC-0017 - Finished processing link: https://www.tiktok.com/@skindozeofficial/live , with total likes 0
+2024-08-17 14:50:10,539 - INFO - live_view_shopee - ID : 6 - POC-0017 - LiveView cycle completed
+2024-08-17 14:50:10,667 - INFO - live_view_shopee - ID : 6 - POC-0017 - Response sent
+2024-08-17 14:50:21,606 - INFO - live_view_shopee - ID : 6 - POC-0017 - Input data parsed
+2024-08-17 14:50:21,606 - INFO - live_view_shopee - ID : 6 - POC-0017 - Starting process for link: https://www.tiktok.com/@skindozeofficial/live
+2024-08-17 14:50:33,626 - INFO - live_view_shopee - ID : 6 - POC-0017 - Navigated and clicked through the app
+2024-08-17 14:51:17,662 - WARNING - live_view_shopee - ID : 6 - POC-0017 - The live stream is currently offline
+2024-08-17 14:51:17,899 - SUCCESS - live_view_shopee - ID : 6 - POC-0017 - Finished processing link: https://www.tiktok.com/@skindozeofficial/live , with total likes 0
+2024-08-17 14:51:17,899 - INFO - live_view_shopee - ID : 6 - POC-0017 - LiveView cycle completed
+2024-08-17 14:51:18,014 - INFO - live_view_shopee - ID : 6 - POC-0017 - Response sent
+2024-08-17 14:51:21,254 - INFO - live_view_shopee - ID : 6 - POC-0017 - Input data parsed
+2024-08-17 14:51:21,254 - INFO - live_view_shopee - ID : 6 - POC-0017 - Starting process for link: https://www.tiktok.com/@skindozeofficial/live
+2024-08-17 14:51:33,428 - INFO - live_view_shopee - ID : 6 - POC-0017 - Navigated and clicked through the app
+2024-08-17 14:52:17,652 - WARNING - live_view_shopee - ID : 6 - POC-0017 - The live stream is currently offline
+2024-08-17 14:52:17,887 - SUCCESS - live_view_shopee - ID : 6 - POC-0017 - Finished processing link: https://www.tiktok.com/@skindozeofficial/live , with total likes 0
+2024-08-17 14:52:17,888 - INFO - live_view_shopee - ID : 6 - POC-0017 - LiveView cycle completed
+2024-08-17 14:52:18,019 - INFO - live_view_shopee - ID : 6 - POC-0017 - Response sent
+2024-08-17 14:52:20,015 - INFO - live_view_shopee - ID : 6 - POC-0017 - Input data parsed
+2024-08-17 14:52:20,015 - INFO - live_view_shopee - ID : 6 - POC-0017 - Starting process for link: https://www.tiktok.com/@skindozeofficial/live
+2024-08-17 14:52:32,129 - INFO - live_view_shopee - ID : 6 - POC-0017 - Navigated and clicked through the app
+2024-08-17 14:53:16,501 - WARNING - live_view_shopee - ID : 6 - POC-0017 - The live stream is currently offline
+2024-08-17 14:53:16,741 - SUCCESS - live_view_shopee - ID : 6 - POC-0017 - Finished processing link: https://www.tiktok.com/@skindozeofficial/live , with total likes 0
+2024-08-17 14:53:16,741 - INFO - live_view_shopee - ID : 6 - POC-0017 - LiveView cycle completed
+2024-08-17 14:53:16,889 - INFO - live_view_shopee - ID : 6 - POC-0017 - Response sent
+2024-08-17 14:53:18,848 - INFO - live_view_shopee - ID : 6 - POC-0017 - Input data parsed
+2024-08-17 14:53:18,848 - INFO - live_view_shopee - ID : 6 - POC-0017 - Starting process for link: https://www.tiktok.com/@skindozeofficial/live
+2024-08-17 14:53:31,104 - INFO - live_view_shopee - ID : 6 - POC-0017 - Navigated and clicked through the app
+2024-08-17 14:54:15,387 - WARNING - live_view_shopee - ID : 6 - POC-0017 - The live stream is currently offline
+2024-08-17 14:54:15,402 - WARNING - live_view_shopee - ID : 6 - POC-0017 - Task status is 4, breaking the loop
+2024-08-17 14:54:15,402 - INFO - live_view_shopee - ID : 6 - POC-0017 - LiveView cycle completed
+2024-08-17 14:54:15,786 - INFO - live_view_shopee - ID : 6 - POC-0017 - Response sent

@@ -3,8 +3,7 @@ import json
 import time
 import subprocess
 import traceback
-import logging
-import os
+import logger_config
 from appium import webdriver
 from appium.webdriver.common.touch_action import TouchAction
 from selenium.webdriver.support.ui import WebDriverWait
@@ -12,30 +11,28 @@ from selenium.webdriver.support import expected_conditions as EC
 from appium.webdriver.common.mobileby import MobileBy
 from selenium.common.exceptions import NoSuchElementException
 
-# Set up logging
-log_dir = os.path.join(os.getcwd(), 'log')
-os.makedirs(log_dir, exist_ok=True)
-log_file = os.path.join(log_dir, 'live_comment_single_tiktok.log')
-logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s', filename=log_file, filemode='a')
-logger = logging.getLogger()
 
 def main(data):
     try:
         input_data = json.loads(data)
-        logger.info('Input data parsed')
+
+        script_name = input_data["script_name"]
+        task_id = input_data.get("id")
 
         link = input_data["link"]
         delay = input_data["delay"]
         comment_to_use = input_data.get("comment_to_use", [])
-    
+        
         device_info = input_data.get("device", {})
-        task_id = input_data.get("id") 
-
-        # Extract necessary details from the device_info
         device_name = device_info.get("name")
+        device_number = device_info.get("no_hp")
         device_udid = device_info.get("serial_number")
         system_port = device_info.get("system_port")
         appium_port = device_info.get("server_port")
+
+        # Setup logger
+        logger = logger_config.setup_logger(script_name, task_id, device_number)
+        logger.info('Input data parsed')  # This should now log without issues
 
         desired_caps = {
             "platformName": "Android",
@@ -46,8 +43,6 @@ def main(data):
             "systemPort": system_port,
             "newCommandTimeout": 300
         }
-
-        logger.info(f'Device Name :  {device_name} ,Link: {link}, Delay: {delay}, Comment To Use: {comment_to_use}')
 
         driver = webdriver.Remote(f'http://127.0.0.1:{appium_port}/wd/hub', desired_caps)
         wait = WebDriverWait(driver, 30)
@@ -67,20 +62,20 @@ def main(data):
             driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("allow")').click()
             logger.info('Clicked "allow" button')
         except NoSuchElementException:
-            logger.warning('No "allow" button found')
+            logger.info('No "allow" button found')
             pass
         try:
             driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Not now")').click()
             logger.info('Clicked "Not now" button')
         except NoSuchElementException:
-            logger.warning('No "Not now" button found')
+            logger.info('No "Not now" button found')
             pass
         try:
             driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Follow your friends")').click()
             TouchAction(driver).tap(None, 560, 300, 1).perform()
-            logger.info('Clicked "Follow your friends" button and performed tap action')
+            logger.info('Close "Follow your friends" Pop Up')
         except NoSuchElementException:
-            logger.warning('No "Follow your friends" button found')
+            logger.info('No "Follow your friends" Pop Up Found')
             pass
         
         live_status = 'online'
@@ -89,38 +84,34 @@ def main(data):
 
         try:
             comment_element = driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Add")')
-            logger.info('Found "Add" element')
+            logger.success('The live stream is on!')
         except NoSuchElementException:
             try:
                 comment_element = driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Comment")')
-                logger.info('Found "Comment" element')
+                logger.success('The live stream is on!')
             except NoSuchElementException:
                 live_status = 'offline'
                 text_comment_ditemukan = False
-                logger.warning('No "Add" or "Comment" element found')
+                logger.warning('The live stream is currently offline') 
                 comment_element = None
 
         if comment_element:
             comment_location = comment_element.location
             comment_size = comment_element.size
-            comment_coordinates = (comment_location['x'] + comment_size['width'] // 2,
-                                   comment_location['y'] + comment_size['height'] // 2)
+            comment_coordinates = (comment_location['x'] + comment_size['width'] // 2, comment_location['y'] + comment_size['height'] // 2)
         for comment in comment_to_use:
             if text_comment_ditemukan:
-                # Tap on the location of the "Add" or "Comment" element
                 subprocess.run(["adb", "-s", device_udid, "shell", "input", "tap", str(comment_coordinates[0]), str(comment_coordinates[1])])
                 time.sleep(1)
                 element = driver.find_element(MobileBy.CLASS_NAME, 'android.widget.EditText')
-                element.set_text(comment.strip())  # Menghapus spasi di awal dan akhir komentar
-                logger.info(f'Entered comment: {comment.strip()}')
-
+                element.set_text(comment.strip())
                 time.sleep(1)
-
                 subprocess.run(["adb", "-s", device_udid, "shell", "input", "keyevent", "66"])
+                logger.success(f'Entered comment: {comment.strip()}')
                 time.sleep(int(delay))
 
         driver.quit()
-        logger.info('Stopped the app and quit the driver')
+        logger.info('Livestreaming cycle completed')
 
         # Create a response dictionary
         response = {
@@ -145,7 +136,7 @@ def main(data):
             "processed_at": time.strftime("%Y-%m-%d %H:%M:%S"),
             "message": f"{str(e)}\n{traceback.format_exc()}"
         }
-        logger.error(f'Error occurred: {response["message"]}')
+        # logger.error(f'Error occurred: {response["message"]}')
     finally:
         subprocess.run(["adb", "-s", device_udid, "shell","input", "keyevent", "3"])  # Home
         subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop","com.ss.android.ugc.trill"])
@@ -155,7 +146,6 @@ def main(data):
         except Exception:
             pass
 
-        # Print the response as JSON
         print(json.dumps(response))
         logger.info('Response sent')
 
@@ -164,4 +154,3 @@ if __name__ == "__main__":
         main(sys.argv[1])
     else:
         print(json.dumps({"status": "error", "message": "No input data provided"}))
-        logger.error('No input data provided')

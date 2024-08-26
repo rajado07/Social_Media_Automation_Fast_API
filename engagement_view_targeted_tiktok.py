@@ -2,8 +2,7 @@ import sys
 import json
 import time
 import traceback
-import logging
-import os
+import logger_config
 import subprocess
 import helper
 from appium import webdriver
@@ -13,29 +12,28 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from appium.webdriver.common.mobileby import MobileBy
 
-# Set up logging
-log_dir = os.path.join(os.getcwd(), 'log')
-os.makedirs(log_dir, exist_ok=True)
-log_file = os.path.join(log_dir, 'engagement_view_targeted_tiktok.log')
-logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s', filename=log_file, filemode='a')
-logger = logging.getLogger()
 
 def main(data):
     views = 0
     try:
         # Parse the input JSON data
         input_data = json.loads(data)
-        logger.info('Input data parsed')
 
+        script_name = input_data["script_name"]
         links = input_data["usernames"]
-        device_info = input_data.get("device", {})
-        task_id = input_data.get("id")  # Ambil task_id dari input data
+        task_id = input_data.get("id") 
 
-        # Extract necessary details from the device_info
+        device_info = input_data.get("device", {})
         device_name = device_info.get("name")
+        device_number = device_info.get("no_hp")
         device_udid = device_info.get("serial_number")
         system_port = device_info.get("system_port")
         appium_port = device_info.get("server_port")
+
+        # Setup logger
+        logger = logger_config.setup_logger(script_name, task_id, device_number)
+        logger.info('Input data parsed')  # This should now log without issues
+
 
         desired_caps = {
             "platformName": "Android",
@@ -69,26 +67,26 @@ def main(data):
             TouchAction(driver).tap(None, 917, 824, 1).perform()
             logger.info('Verified to continue')
         except TimeoutException:
-            logger.warning('Verification step timed out')
+            logger.info('Verification step timed out')
 
         try:
             driver.find_element(MobileBy.ANDROID_UIAUTOMATOR,'new UiSelector().textContains("allow")').click()
             logger.info('Clicked "allow" button')
         except NoSuchElementException:
-            logger.warning('No "allow" button found')
+            logger.info('No "allow" button found')
 
         try:
             driver.find_element(MobileBy.ANDROID_UIAUTOMATOR,'new UiSelector().textContains("Follow your friends")').click()
             TouchAction(driver).tap(None, 560, 300, 1).perform()
             logger.info('Clicked "Follow your friends" button and performed tap action')
         except NoSuchElementException:
-            logger.warning('No "Follow your friends" button found')
+            logger.info('No "Follow your friends" button found')
 
         try:
             driver.find_element(MobileBy.ANDROID_UIAUTOMATOR,'new UiSelector().textContains("Got it")').click()
             logger.info('Clicked "Got it" button')
         except NoSuchElementException:
-            logger.warning('No "Got it" button found')
+            logger.info('No "Got it" button found')
 
         for _ in range(20):  # Scroll Ke Atas dan Kebawah
             wait.until(EC.presence_of_element_located((MobileBy.XPATH, '//android.widget.ImageView[@content-desc="Like"]')))
@@ -116,11 +114,11 @@ def main(data):
 
             status = helper.check_task_status("EngagementView", task_id)
             if status == 4:
-                logger.info('Task status is 4, breaking the loop')
+                logger.warning('Task status is 4, breaking the loop')
                 break
 
         driver.quit()
-        logger.info('Driver quit successfully')
+        logger.info('TargetedView cycle completed')
 
         # Create a response dictionary
         response = {

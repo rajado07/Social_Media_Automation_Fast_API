@@ -3,8 +3,7 @@ import json
 import time
 import subprocess
 import traceback
-import logging
-import os
+import logger_config
 from appium import webdriver
 from appium.webdriver.common.touch_action import TouchAction
 from selenium.webdriver.support.ui import WebDriverWait
@@ -12,14 +11,8 @@ from selenium.webdriver.support import expected_conditions as EC
 from appium.webdriver.common.mobileby import MobileBy
 from selenium.common.exceptions import NoSuchElementException, TimeoutException, WebDriverException
 
-# Set up logging
-log_dir = os.path.join(os.getcwd(), 'log')
-os.makedirs(log_dir, exist_ok=True)
-log_file = os.path.join(log_dir, 'live_comment_multi_shopee.log')
-logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s', filename=log_file, filemode='a')
-logger = logging.getLogger()
 
-def scroll_and_click_text(target_element_text,  driver, device_name):
+def scroll_and_click_text(target_element_text,  driver):
     element_found = False
     while not element_found:
         try:
@@ -28,27 +21,31 @@ def scroll_and_click_text(target_element_text,  driver, device_name):
             target_element.click()
             element_found = True
         except Exception as e:
-            print(f"{device_name} - Element not found, scrolling...")
             driver.find_element(MobileBy.ANDROID_UIAUTOMATOR,'new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(new UiSelector().textContains("{}"));'.format(target_element_text))
 
 def main(data):
     try:
         input_data = json.loads(data)
-        logger.info('Input data parsed')
+
+        script_name = input_data["script_name"]
+        task_id = input_data.get("id")
 
         link = input_data["link"]
         delay = input_data["delay"]
         profile = input_data["profile_to_use"]
         comment_to_use = input_data.get("comment_to_use", [])
-    
-        device_info = input_data.get("device", {})
-        task_id = input_data.get("id") 
 
-        # Extract necessary details from the device_info
+        device_info = input_data.get("device", {})
         device_name = device_info.get("name")
+        device_number = device_info.get("no_hp")
         device_udid = device_info.get("serial_number")
         system_port = device_info.get("system_port")
         appium_port = device_info.get("server_port")
+
+    
+        # Setup logger
+        logger = logger_config.setup_logger(script_name, task_id, device_number)
+        logger.info('Input data parsed')
 
         desired_caps = {
             "platformName": "Android",
@@ -60,8 +57,6 @@ def main(data):
             "newCommandTimeout": 300
         }
 
-        logger.info(f'Device Name :  {device_name} ,Link: {link}, Delay: {delay}, Comment To Use: {comment_to_use} , Profile : {profile}')
-
         driver = webdriver.Remote(f'http://127.0.0.1:{appium_port}/wd/hub', desired_caps)
         wait = WebDriverWait(driver, 30)
 
@@ -69,10 +64,12 @@ def main(data):
         subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop","com.ss.android.ugc.trill"])
 
         # PILIH PROFILE
+        logger.info('In the process of choosing a profile')
         wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("XBackup")'))).click()
         wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR,'new UiSelector().textContains("Tambah Slot")'))).click()
         time.sleep(5)
-        scroll_and_click_text(profile, driver, device_name)
+        scroll_and_click_text(profile, driver)
+        logger.info(f'Profile {profile} selected successfully')
         time.sleep(5)
 
         subprocess.run(["adb", "-s", device_udid, "shell","input", "keyevent", "3"])  # Home
@@ -88,6 +85,7 @@ def main(data):
         TouchAction(driver).tap(None, 955, 1964, 1).perform()  # RANDOM XONTLO
         time.sleep(5)
         TouchAction(driver).tap(None, 955, 1777, 1).perform()  # FAST REBOOT
+        logger.info('Successfully updated the devices property')
 
         time.sleep(5)
         subprocess.run(["adb", "-s", device_udid, "shell","input", "keyevent", "3"])  # Home
@@ -107,10 +105,10 @@ def main(data):
         try:
             wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Live")'))).click()
             wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("LIVE")'))).click()
-            logger.info('LIVE element found and clicked')
+            logger.success('The live stream is on!')
             live = True
         except TimeoutException:
-            logger.warning('LIVE element not found')
+            logger.warning('The live stream is currently offline') 
             live = False
 
         live_status = 'offline'
@@ -132,21 +130,20 @@ def main(data):
                 comment_location = comment_element.location
                 comment_size = comment_element.size
                 comment_coordinates = (comment_location['x'] + comment_size['width'] // 2, comment_location['y'] + comment_size['height'] // 2)
-
+                
             for comment in comment_to_use:
                 if text_comment_ditemukan:
-                    # Tap on the location of the "Add" or "Comment" element
                     subprocess.run(["adb", "-s", device_udid, "shell", "input", "tap", str(comment_coordinates[0]), str(comment_coordinates[1])])
                     time.sleep(1)
                     element = driver.find_element(MobileBy.CLASS_NAME, 'android.widget.EditText')
-                    element.set_text(comment.strip())  # Menghapus spasi di awal dan akhir komentar
+                    element.set_text(comment.strip())  
                     time.sleep(5)
-                    TouchAction(driver).tap(None, 1013, 1496,1).perform()  # Post Komentar
-                    logger.info(f'Entered comment: {comment.strip()}')
+                    TouchAction(driver).tap(None, 1013, 1496,1).perform()  #
+                    logger.success(f'Entered comment: {comment.strip()}')
                     time.sleep(int(delay))
-
+                    
         driver.quit()
-        logger.info('Stopped the app and quit the driver')
+        logger.info('Livestreaming cycle completed')
 
         # Create a response dictionary
         response = {
@@ -190,4 +187,3 @@ if __name__ == "__main__":
         main(sys.argv[1])
     else:
         print(json.dumps({"status": "error", "message": "No input data provided"}))
-        logger.error('No input data provided')

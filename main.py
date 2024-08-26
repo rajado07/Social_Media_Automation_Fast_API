@@ -1,4 +1,6 @@
-from fastapi import FastAPI, Request , HTTPException
+from fastapi import FastAPI, Request, HTTPException
+from fastapi.staticfiles import StaticFiles
+from pydantic import BaseModel
 import subprocess
 import json
 import logging
@@ -8,11 +10,20 @@ import os
 
 app = FastAPI()
 
-LOG_DIRECTORY = os.path.join(os.path.dirname(__file__), 'log')
+# Base URL of your FastAPI server (adjust this according to your server's configuration)
+base_url = "http://127.0.0.1:8000"
 
+LOG_DIRECTORY = os.path.join(os.path.dirname(__file__), 'log')
+screenshots_directory = "screenshots/upload/"
+
+# Mount the directory for serving static files
+app.mount("/static", StaticFiles(directory=screenshots_directory), name="static")
 
 # Konfigurasi logging
 logging.basicConfig(level=logging.INFO)
+
+class ScreenshotResponse(BaseModel):
+    imageUrl: str
 
 async def run_python_script(script_name, data):
     python_script = f"{script_name}.py"
@@ -140,7 +151,6 @@ async def check_usb_connections():
         logging.exception("Exception occurred while checking USB connections")
         raise HTTPException(status_code=500, detail=str(e))
     
-
 @app.post("/reboot")
 async def reboot_device(request: Request):
     data = await request.json()
@@ -161,7 +171,6 @@ async def reboot_device(request: Request):
         logging.error(f"Failed to reboot device: {e}")
         raise HTTPException(status_code=500, detail=f"Failed to reboot device: {e}")
     
-
 @app.get("/logs")
 async def get_log_list():
     """Return the list of log files in the log directory."""
@@ -171,7 +180,6 @@ async def get_log_list():
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
     
-
 @app.get("/logs/{log_name}")
 async def get_log_by_name(log_name: str):
     """Read the contents of a specific log file."""
@@ -189,3 +197,22 @@ async def get_log_by_name(log_name: str):
         return {"log_name": log_name, "content": log_content}
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
+    
+@app.get("/screenshot/{task_id}", response_model=ScreenshotResponse)
+async def get_upload_screenshot(task_id: int):
+    # Construct possible file paths using the task_id
+    possible_files = [
+        os.path.join(screenshots_directory, f"{task_id}.jpg"),
+        os.path.join(screenshots_directory, f"{task_id}.png"),
+    ]
+    
+    # Check if any of the files exist
+    for file_path in possible_files:
+        if os.path.exists(file_path):
+            # Construct the URL to the file
+            filename = os.path.basename(file_path)
+            image_url = f"{base_url}/static/{filename}"
+            return {"imageUrl": image_url}
+    
+    # If no file is found, raise a 404 error
+    raise HTTPException(status_code=404, detail="Screenshot not found")

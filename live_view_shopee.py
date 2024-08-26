@@ -4,41 +4,35 @@ import time
 import subprocess
 import traceback
 import helper
-import os
+import logger_config
 from appium import webdriver
 from appium.webdriver.common.touch_action import TouchAction
 from selenium.common.exceptions import NoSuchElementException, TimeoutException, WebDriverException
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from appium.webdriver.common.mobileby import MobileBy
-import logging
-
-# Set up logging
-log_dir = os.path.join(os.getcwd(), 'log')
-os.makedirs(log_dir, exist_ok=True)
-log_file = os.path.join(log_dir, 'live_view_shopee.log')
-logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s', filename=log_file, filemode='a')
-logger = logging.getLogger()
 
 def main(data):
     try:
         # Parse the input JSON data
         input_data = json.loads(data)
-        logger.info('Input data parsed')
+
+        script_name = input_data["script_name"]
+        task_id = input_data.get("id")
 
         raw_links = input_data["links"]
-        links = raw_links.split(',')  # Memisahkan links dengan koma
-        # logger.info(f'Links to process: {links}')
+        links = raw_links.split(',')  
 
         device_info = input_data.get("device", {})
-        task_id = input_data.get("id")  # Ambil task_id dari input data
-        # logger.info(f'Device info: {device_info}, Task ID: {task_id}')
-
-        # Extract necessary details from the device_info
         device_name = device_info.get("name")
+        device_number = device_info.get("no_hp")
         device_udid = device_info.get("serial_number")
         system_port = device_info.get("system_port")
         appium_port = device_info.get("server_port")
+
+        # Setup logger
+        logger = logger_config.setup_logger(script_name, task_id, device_number)
+        logger.info('Input data parsed')  # This should now log without issues
 
         desired_caps = {
             "platformName": "Android",
@@ -61,31 +55,27 @@ def main(data):
             wait.until(EC.element_to_be_clickable((MobileBy.ID, 'net.fast_notepad_notes_app.fastnotepad:id/fab'))).click()
             wait.until(EC.element_to_be_clickable((MobileBy.ID, 'net.fast_notepad_notes_app.fastnotepad:id/editText'))).click()
             wait.until(EC.element_to_be_clickable((MobileBy.ID, 'net.fast_notepad_notes_app.fastnotepad:id/editText'))).send_keys(link)
-            logger.info('Entered link into Fast Notepad')
-
             wait.until(EC.element_to_be_clickable((MobileBy.XPATH, '//android.widget.ImageButton[@content-desc="Navigate up"]'))).click()
             wait.until(EC.element_to_be_clickable((MobileBy.ID, 'net.fast_notepad_notes_app.fastnotepad:id/text1'))).click()
+            logger.info('Navigated and clicked through the app')
 
             time.sleep(3)
             TouchAction(driver).tap(None, 89, 297, 1).perform()  # CLICK LINK URL
-            logger.info('Clicked on the link URL')
             time.sleep(10)
 
             try:
                 wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Live")'))).click()
-                logger.info('Live element clicked')
-
                 wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("LIVE")'))).click()
-                logger.info('LIVE element found and clicked')
+                logger.success('The live stream is on!')
                 live = True
             except TimeoutException:
-                logger.warning('LIVE element not found')
+                logger.warning('The live stream is currently offline') 
                 live = False
 
             if live:
                 element_found = False
-                for _ in range(2):  # Looping sebanyak 10 kali
-                    for _ in range(100):  # Tap Like sebanyak 10 kali
+                for _ in range(2):  # Looping sebanyak 2 kali
+                    for _ in range(100):  # Tap Like sebanyak 100 kali
                         subprocess.run(["adb", "-s", device_udid, "shell", "input", "tap", "950", "2189"])  # Tap Like 
                         like += 1 
                         logger.info(f'Tap Like performed, total likes: {like}')
@@ -98,16 +88,16 @@ def main(data):
                         logger.warning('Element with text "Beri Komentar" not found')
 
                 if not element_found:
-                    logger.info('Element with text "Beri Komentar" not found after 20 iterations, exiting.')
+                    logger.warning('Element with text "Beri Komentar" not found after 100 iterations, exiting.')
                     break
                 
             status = helper.check_task_status("LiveView", task_id)
             if status == 4:
-                logger.info('Task status is 4, breaking the loop')
+                logger.warning('Task status is 4, breaking the loop')
                 break
                 
             driver.quit()
-            logger.info(f'Finished processing link: {link}')
+            logger.success(f'Finished processing link: {link} , with total likes {like}')
 
         # Create a response dictionary
         response = {
@@ -120,7 +110,7 @@ def main(data):
             "processed_at": time.strftime("%Y-%m-%d %H:%M:%S"),
             "message": "Success",
         }
-        logger.info('Task completed successfully')
+        logger.info('LiveView cycle completed')
 
     except Exception as e:
         # Handle exceptions and create an error response
@@ -152,4 +142,3 @@ if __name__ == "__main__":
     else:
         response = {"status": "error", "message": "No input data provided"}
         print(json.dumps(response))
-        logger.error('No input data provided')

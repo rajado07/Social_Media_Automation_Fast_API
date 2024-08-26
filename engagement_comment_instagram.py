@@ -1,11 +1,9 @@
 import sys
 import json
-import os
 import time
-import logging
 import subprocess
 import traceback
-import datetime
+import logger_config
 from appium import webdriver
 from appium.webdriver.common.touch_action import TouchAction
 from selenium.common.exceptions import NoSuchElementException
@@ -14,17 +12,8 @@ from selenium.webdriver.support import expected_conditions as EC
 from appium.webdriver.common.mobileby import MobileBy
 from selenium.common.exceptions import TimeoutException , WebDriverException
 
-# Set up logging
-log_dir = os.path.join(os.getcwd(), 'log')
-os.makedirs(log_dir, exist_ok=True)
-log_file = os.path.join(log_dir, 'engagement_comment_instagram.log')
-logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s', filename=log_file, filemode='a')
-logger = logging.getLogger()
-
-
 def send_text_via_adb_shell(device_udid, text):
     subprocess.run(["adb", "-s", device_udid, "shell", "input", "text", text])
-
 
 def scroll_and_click_text(target_element_text, driver):
     driver.implicitly_wait(10)
@@ -40,21 +29,25 @@ def scroll_and_click_text(target_element_text, driver):
 
 def main(data):
     try:
-        # Parse the input JSON data
         input_data = json.loads(data)
-        
-        link = input_data["link"]
-        device_info = input_data.get("device", {})
-        task_id = input_data.get("id")  # Ambil task_id dari input data
 
-        profile = input_data["profile_to_use"]
+        script_name = input_data["script_name"]
+        task_id = input_data.get("id")
+
+        link = input_data["link"]
+        # profile = input_data["profile_to_use"]
         comment_to_use = input_data.get("comment_to_use", [])
 
-        # Extract necessary details from the device_info
+        device_info = input_data.get("device", {})
         device_name = device_info.get("name")
+        device_number = device_info.get("no_hp")
         device_udid = device_info.get("serial_number")
         system_port = device_info.get("system_port")
         appium_port = device_info.get("server_port")
+
+         # Setup logger
+        logger = logger_config.setup_logger(script_name, task_id, device_number)
+        logger.info('Input data parsed')
 
         desired_caps = {
             "platformName": "Android",
@@ -81,12 +74,14 @@ def main(data):
             wait.until(EC.element_to_be_clickable((MobileBy.ID, 'net.fast_notepad_notes_app.fastnotepad:id/editText'))).send_keys(link)
             wait.until(EC.element_to_be_clickable((MobileBy.XPATH, '//android.widget.ImageButton[@content-desc="Navigate up"]'))).click()
             wait.until(EC.element_to_be_clickable((MobileBy.ID, 'net.fast_notepad_notes_app.fastnotepad:id/text1'))).click()
+            logger.info('Navigated and clicked through the app')
 
             time.sleep(3)
             TouchAction(driver).tap(None, 89, 297, 1).perform()  # CLICK LINK URL
             time.sleep(10)
 
             subprocess.run(["adb", "-s", device_udid, "shell","input", "tap", str(989), str(1455)])   # Like Reels
+            logger.success('Post successfully liked')
 
             wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Add comment")'))).click()
             wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Add a")'))).click()
@@ -96,7 +91,7 @@ def main(data):
             subprocess.run(["adb", "-s", device_udid, "shell", "input", "tap", str(994), str(1456)])   # Click Post Comment on Reels
             TouchAction(driver).tap(None, 1674, 2553, 1).perform()  # Click Post
             time.sleep(5)
-            logger.info(f"{device_name} - Berhasil Post Komentar Instagram : {comment_to_use}")
+            logger.success(f"Successfully posted comment : {comment_to_use}")
             driver.quit()
             break
 

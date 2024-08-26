@@ -4,8 +4,7 @@ import time
 import subprocess
 import traceback
 import random
-import logging
-import os
+import logger_config
 import helper
 from appium import webdriver
 from appium.webdriver.common.touch_action import TouchAction
@@ -14,33 +13,29 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from appium.webdriver.common.mobileby import MobileBy
 
-# Set up logging
-log_dir = os.path.join(os.getcwd(), 'log')
-os.makedirs(log_dir, exist_ok=True)
-log_file = os.path.join(log_dir, 'engagement_view_home_tiktok.log')
-logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s', filename=log_file, filemode='a')
-logger = logging.getLogger()
-
 def main(data):
     views = 0
     try:
         # Parse the input JSON data
         input_data = json.loads(data)
-        logger.info('Input data parsed')
 
-        # Split usernames by comma and select one randomly
+        script_name = input_data["script_name"]
         usernames = input_data["usernames"].split(',')
-        selected_username = random.choice(usernames).strip()
-        logger.info(f'Selected username: {selected_username}')
+        task_id = input_data.get("id") 
 
         device_info = input_data.get("device", {})
-        task_id = input_data.get("id")  # Ambil task_id dari input data
-
-        # Extract necessary details from the device_info
         device_name = device_info.get("name")
+        device_number = device_info.get("no_hp")
         device_udid = device_info.get("serial_number")
         system_port = device_info.get("system_port")
         appium_port = device_info.get("server_port")
+
+        # Setup logger
+        logger = logger_config.setup_logger(script_name, task_id, device_number)
+        logger.info('Input data parsed')  # This should now log without issues
+
+        selected_username = random.choice(usernames).strip()
+        logger.info(f'Selected username: {selected_username}')
 
         desired_caps = {
             "platformName": "Android",
@@ -74,20 +69,20 @@ def main(data):
             TouchAction(driver).tap(None, 917, 824, 1).perform()
             logger.info('Verified to continue')
         except TimeoutException:
-            logger.warning('Verification step timed out')
+            logger.info('Verification step timed out')
 
         try:
             driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("allow")').click()
             logger.info('Clicked "allow" button')
         except NoSuchElementException:
-            logger.warning('No "allow" button found')
+            logger.info('No "allow" button found')
 
         try:
             driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Follow your friends")').click()
             TouchAction(driver).tap(None, 560, 300, 1).perform()
             logger.info('Clicked "Follow your friends" button and performed tap action')
         except NoSuchElementException:
-            logger.warning('No "Follow your friends" button found')
+            logger.info('No "Follow your friends" button found')
 
         wait.until(EC.element_to_be_clickable((MobileBy.XPATH, '//android.widget.GridView/android.widget.FrameLayout[1]'))).click()
         logger.info('Clicked on the first video')
@@ -131,11 +126,11 @@ def main(data):
 
             status = helper.check_task_status("EngagementView", task_id)
             if status == 4:
-                logger.info('Task status is 4, breaking the loop')
+                logger.warning('Task status is 4, breaking the loop')
                 break
 
         driver.quit()
-        logger.info('Driver quit successfully')
+        logger.info('HomePageView cycle completed')
 
         # Create a response dictionary
         response = {
