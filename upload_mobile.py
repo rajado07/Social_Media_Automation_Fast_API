@@ -175,6 +175,7 @@ def main(data):
 
                 if drive in link:
                     logger.info("Link type is google drive")
+                    take_screenshot(task_id,driver,logger )
                     wait.until(EC.presence_of_element_located((MobileBy.XPATH, "//android.widget.Button[@content-desc='More options']"))).click()
                     wait.until(EC.element_to_be_clickable((MobileBy.ANDROID_UIAUTOMATOR,'new UiSelector().text("Download")'))).click()
                     time.sleep(3)
@@ -216,6 +217,7 @@ def main(data):
                         driver.find_element(MobileBy.ANDROID_UIAUTOMATOR,'new UiSelector().textContains("Got it")').click()
                     except NoSuchElementException:
                         pass
+                    take_screenshot(task_id,driver,logger )
                     wait.until(EC.element_to_be_clickable((MobileBy.ANDROID_UIAUTOMATOR,'new UiSelector().text("Export")'))).click()
                     wait.until(EC.element_to_be_clickable((MobileBy.ANDROID_UIAUTOMATOR,'new UiSelector().text("Save to device")'))).click()
 
@@ -392,79 +394,109 @@ def main(data):
                         edit_volume_normal = False
                         edit_volume_commercial = False
                     
-                time.sleep(5)
-
-                if edit_volume_normal:
-                    logger.info(f"Edit Volume with Normal Menu")
-                    driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Volume")').click()
-                    time.sleep(5)
-                    driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Original sound")') # Memastikan berada di Halaman Edit Volume
-                    subprocess.run(["adb", "-s", device_udid, "shell","input", "tap", str(542), str(1726)])  # Memastikan Original Sound Volume 100
-                    time.sleep(3)
-
-                    adjust_volume(volume, device_udid,logger)
-                    
-                    time.sleep(3)
-                    driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Done")').click() # Selesai Edit Volume
-                    time.sleep(3)
-                    subprocess.run(["adb", "-s", device_udid, "shell","input", "keyevent", "4"])  # Back
-
-                if edit_volume_commercial:
-                    logger.info("Edit Volume with Commercial Menu")
-                    subprocess.run(["adb", "-s", device_udid, "shell","input", "tap", str(78), str(143)]) # Close Commercial Sound Menu
-                    time.sleep(5)
-                    add_yours = wait.until(EC.element_to_be_clickable((MobileBy.XPATH, '//android.widget.Button[@content-desc="Add Yours"]')))
-                    
-                    # Dapatkan koordinat dari elemen tersebut
-                    add_yours_location = add_yours.location
-                    add_yours_size = add_yours.size
-
-                    # Hitung koordinat tengah dari elemen
-                    add_yours_center_x = int(add_yours_location['x'] + add_yours_size['width'] / 2)
-                    add_yours_center_y = int(add_yours_location['y'] + add_yours_size['height'] / 2)
-
-                    more_x = add_yours_center_x
-                    more_y = add_yours_center_y + 134
-
-
-                    subprocess.run(["adb", "-s", device_udid, "shell", "input", "tap", str(more_x), str(more_y)])
-                    time.sleep(3)
-                    
-                    # SWIPE UNTUK KE MENU SOUND 
-                    start_x = 976
-                    start_y = 1616
-                    end_x = 985
-                    end_y = 609
-                    driver.swipe(start_x, start_y, end_x, end_y, duration=400)
-
-                    time.sleep(3)
-
-                    subprocess.run(["adb", "-s", device_udid, "shell","input", "tap", str(990), str(1391)]) # Click Volume
-
-                    time.sleep(5)
-                    driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Original sound")') # Memastikan berada di Halaman Edit Volume
-                    subprocess.run(["adb", "-s", device_udid, "shell","input", "tap", str(542), str(1726)])  # Memastikan Original Sound Volume 100
-                    time.sleep(3)
-
-                    adjust_volume(volume, device_udid,logger)
-                    
-                    time.sleep(3)
-                    driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Done")').click() # Selesai Edit Volume
-
-                if edit_volume_commercial_sounds_dibawah:
-                    logger.info("Edit Volume with Commercial Menu - Sound Below")
-                    driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Sounds")').click()
-                    driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Volume")').click()
                     time.sleep(5)
 
-                    driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Original sound")') # Memastikan berada di Halaman Edit Volume
-                    subprocess.run(["adb", "-s", device_udid, "shell","input", "tap", str(542), str(1726)])  # Memastikan Original Sound Volume 100
-                    time.sleep(3)
+                    if edit_volume_normal:
+                        logger.info(f"Edit Volume with Normal Menu")
+                        driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Volume")').click()
+                        time.sleep(5)
+                        driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Original sound")') # Memastikan berada di Halaman Edit Volume
+                        subprocess.run(["adb", "-s", device_udid, "shell","input", "tap", str(542), str(1726)])  # Memastikan Original Sound Volume 100
+                        time.sleep(3)
 
-                    adjust_volume(volume, device_udid,logger)
+                        adjust_volume(volume, device_udid,logger)
+                        
+                        time.sleep(3)
+                        driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Done")').click() # Selesai Edit Volume
+                        time.sleep(3)
+                        subprocess.run(["adb", "-s", device_udid, "shell","input", "keyevent", "4"])  # Back
 
-                    time.sleep(3)
-                    driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Done")').click() # Selesai Edit Volume
+                    if edit_volume_commercial:
+                        logger.info("Edit Volume with Commercial Menu")
+                        subprocess.run(["adb", "-s", device_udid, "shell","input", "tap", str(78), str(143)]) # Close Commercial Sound Menu
+                        time.sleep(5)
+                        
+                        try:
+                            add_yours = wait.until(EC.element_to_be_clickable((MobileBy.XPATH, '//android.widget.Button[@content-desc="Add Yours"]')))
+
+                            # Dapatkan koordinat dari elemen tersebut
+                            add_yours_location = add_yours.location
+                            add_yours_size = add_yours.size
+
+                            # Hitung koordinat tengah dari elemen
+                            add_yours_center_x = int(add_yours_location['x'] + add_yours_size['width'] / 2)
+                            add_yours_center_y = int(add_yours_location['y'] + add_yours_size['height'] / 2)
+
+                            more_x = add_yours_center_x
+                            more_y = add_yours_center_y + 134
+
+                            subprocess.run(["adb", "-s", device_udid, "shell", "input", "tap", str(more_x), str(more_y)])
+                            time.sleep(3)
+
+                            # SWIPE UNTUK KE MENU SOUND 
+                            start_x = 976
+                            start_y = 1616
+                            end_x = 985
+                            end_y = 609
+                            driver.swipe(start_x, start_y, end_x, end_y, duration=400)
+
+                            time.sleep(3)
+                            subprocess.run(["adb", "-s", device_udid, "shell","input", "tap", str(990), str(1391)]) # Click Volume
+
+                        except:
+                            # Jika "Add Yours" tidak ditemukan, cari elemen dengan class android.widget.TextView dan teks "Stickers"
+                            stickers = wait.until(EC.element_to_be_clickable((MobileBy.XPATH, '//android.widget.TextView[@text="Stickers"]')))
+
+                            # Dapatkan koordinat dari elemen Stickers
+                            stickers_location = stickers.location
+                            stickers_size = stickers.size
+
+                            # Hitung koordinat tengah dari elemen Stickers
+                            stickers_center_x = int(stickers_location['x'] + stickers_size['width'] / 2)
+                            stickers_center_y = int(stickers_location['y'] + stickers_size['height'] / 2)
+
+                            more_x = stickers_center_x
+                            more_y = stickers_center_y + 134
+
+                            subprocess.run(["adb", "-s", device_udid, "shell", "input", "tap", str(more_x), str(more_y)])
+                            time.sleep(3)
+
+                            # SWIPE UNTUK KE MENU SOUND 
+                            start_x = 976
+                            start_y = 1616
+                            end_x = 985
+                            end_y = 609
+                            driver.swipe(start_x, start_y, end_x, end_y, duration=400)
+
+                            time.sleep(3)
+                            subprocess.run(["adb", "-s", device_udid, "shell","input", "tap", str(977), str(1790)]) # Click Volume
+
+                        time.sleep(5)
+                        driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Original sound")') # Memastikan berada di Halaman Edit Volume
+                        subprocess.run(["adb", "-s", device_udid, "shell","input", "tap", str(542), str(1726)])  # Memastikan Original Sound Volume 100
+                        time.sleep(3)
+
+                        adjust_volume(volume, device_udid,logger)
+                        
+                        time.sleep(3)
+                        driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Done")').click() # Selesai Edit Volume
+
+                    if edit_volume_commercial_sounds_dibawah:
+                        logger.info("Edit Volume with Commercial Menu - Sound Below")
+                        driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Sounds")').click()
+                        driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Volume")').click()
+                        time.sleep(5)
+
+                        driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Original sound")') # Memastikan berada di Halaman Edit Volume
+                        subprocess.run(["adb", "-s", device_udid, "shell","input", "tap", str(542), str(1726)])  # Memastikan Original Sound Volume 100
+                        time.sleep(3)
+
+                        adjust_volume(volume, device_udid,logger)
+
+                        time.sleep(3)
+                        driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Done")').click() # Selesai Edit Volume
+                        time.sleep(3)
+                        subprocess.run(["adb", "-s", device_udid, "shell","input", "keyevent", "4"])  # Back
 
                 time.sleep(5)
                 driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Next")').click()
@@ -496,74 +528,65 @@ def main(data):
                 subprocess.run(["adb", "-s", device_udid, "shell","input", "tap", str(520), str(883)])
                 time.sleep(5)
 
-                daftar_produk = []
-                if products and products.lower() != 'nan':
-                    daftar_produk = products.split(',')
-
-                if not daftar_produk or daftar_produk == ['nan']:
+                # Cek apakah produk tidak kosong dan bukan 'nan'
+                if not products or products == 'nan':
                     logger.info("Product list is empty or 'nan'. Process skipped.")
                 else:
-                    logger.info(f"Inserting Product")
-                    jumlah_pengulangan = len(daftar_produk)
-                    for i in range(jumlah_pengulangan):
-
-                        if not daftar_produk[i].strip():
-                            continue  # Lewati pengulangan jika produk tidak ada
-
-                        cari_produk = '"' + daftar_produk[i].strip() + '"'
-
-                        try:
-                            add_link = wait.until(EC.presence_of_element_located((MobileBy.XPATH, "//android.widget.Button[@content-desc='Add link']")))
-                        except:
-                            add_link = wait.until(EC.presence_of_element_located((MobileBy.XPATH, "//android.view.ViewGroup[@content-desc='Add link']/android.widget.TextView")))
-                        add_link.click()
+                    # Pisahkan produk berdasarkan koma dan hilangkan spasi berlebih
+                    daftar_produk = [p.strip() for p in products.split(',') if p.strip()]
                     
-                        time.sleep(5)
+                    if not daftar_produk:
+                        logger.info("Product list is empty after splitting. Process skipped.")
+                    else:
+                        logger.info(f"Inserting Products: {daftar_produk}")
+                        for produk in daftar_produk:
+                            cari_produk = f'"{produk}"'
 
-                        add_product = wait.until(EC.presence_of_element_located((MobileBy.XPATH, "//android.widget.TextView[@text='Product']")))
-                        x_coordinate = add_product.location['x']
-                        y_coordinate = add_product.location['y']
-                        action = TouchAction(driver)
-                        action.tap(x=x_coordinate, y=y_coordinate).perform()
+                            # Klik tombol 'Add link'
+                            try:
+                                add_link = wait.until(EC.presence_of_element_located((MobileBy.XPATH, "//android.widget.Button[@content-desc='Add link']")))
+                            except:
+                                add_link = wait.until(EC.presence_of_element_located((MobileBy.XPATH, "//android.view.ViewGroup[@content-desc='Add link']/android.widget.TextView")))
+                            add_link.click()
 
-                        time.sleep(5)
-
-                        wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Add product links")'))) # Memastikan berada di Halaman Add product
-                        # Click Search Box
-                        subprocess.run(["adb", "-s", device_udid, "shell", "input", "tap", str(230), str(289)])
-                        time.sleep(5)
-
-                        # Consider untuk menambahkan add product disini, karena ada poup app dari add , lalu ada konfirmasi add lagi.
-
-                        wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Add product links")'))) # Memastikan berada di Halaman Add product
-                        send_text_via_adb_shell(cari_produk, device_udid)  # Cari Product
-
-                        # Enter Nama Produk yang Sudah di Masukkan
-                        subprocess.run(["adb", "-s", device_udid,"shell", "input", "keyevent", "66"])
-                        time.sleep(5)
-
-                        # Click Add Product Paling Atas
-                        wait.until(EC.element_to_be_clickable((MobileBy.XPATH, '(//com.lynx.tasm.behavior.ui.LynxFlattenUI[@content-desc="Add"])[1]'))).click()
-                        # subprocess.run(["adb", "-s", deviceUdid, "shell", "input", "tap", str(917), str(690)])
-                        time.sleep(10)
-
-                        # Enter Nama Produk yang Sudah di Masukkan
-                        subprocess.run(["adb", "-s", device_udid,"shell", "input", "keyevent", "66"])
-                        time.sleep(10)
-
-                        try:
-                            wait.until(EC.element_to_be_clickable((MobileBy.XPATH, '//com.lynx.tasm.behavior.ui.text.FlattenUIText[@content-desc="Add"]'))).click()
                             time.sleep(5)
-                        except TimeoutException:
-                            # Dont Show This Again
-                            subprocess.run(["adb", "-s", device_udid, "shell", "input", "tap", str(546), str(1542)])
+
+                            # Masuk ke halaman produk dan pilih produk
+                            add_product = wait.until(EC.presence_of_element_located((MobileBy.XPATH, "//android.widget.TextView[@text='Product']")))
+                            action = TouchAction(driver)
+                            action.tap(x=add_product.location['x'], y=add_product.location['y']).perform()
+                            time.sleep(5)
+
+                            # Pencarian produk dan menambahkannya
+                            wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Add product links")')))
+                            subprocess.run(["adb", "-s", device_udid, "shell", "input", "tap", str(230), str(289)])
+                            time.sleep(5)
+                            send_text_via_adb_shell(device_udid,cari_produk, )
+                            subprocess.run(["adb", "-s", device_udid, "shell", "input", "keyevent", "66"])
+                            time.sleep(5)
+
+                            # Klik produk teratas untuk ditambahkan
+                            wait.until(EC.element_to_be_clickable((MobileBy.XPATH, '(//com.lynx.tasm.behavior.ui.LynxFlattenUI[@content-desc="Add"])[1]'))).click()
+                            time.sleep(10)
+
+                            # Konfirmasi penambahan produk
+                            subprocess.run(["adb", "-s", device_udid, "shell", "input", "keyevent", "66"])
+                            time.sleep(10)
+
+                            # Blok try-except sesuai permintaan Anda
                             try:
                                 wait.until(EC.element_to_be_clickable((MobileBy.XPATH, '//com.lynx.tasm.behavior.ui.text.FlattenUIText[@content-desc="Add"]'))).click()
-                            except TimeoutException:
                                 time.sleep(5)
-                                pass
+                            except TimeoutException:
+                                # Don't Show This Again
+                                subprocess.run(["adb", "-s", device_udid, "shell", "input", "tap", str(546), str(1542)])
+                                try:
+                                    wait.until(EC.element_to_be_clickable((MobileBy.XPATH, '//com.lynx.tasm.behavior.ui.text.FlattenUIText[@content-desc="Add"]'))).click()
+                                except TimeoutException:
+                                    time.sleep(5)
+                                    pass
 
-                        logger.info("Successfully Inserted Product")
+                            logger.info(f"Successfully Inserted Product: {produk}")
 
                 time.sleep(5)
 
@@ -612,9 +635,6 @@ def main(data):
                         time.sleep(3)  # Jeda 3 detik sebelum memeriksa kembali
 
                 time.sleep(5)
-                subprocess.run(["adb", "-s", device_udid, "shell","input", "keyevent", "3"])  # Kembali Ke Home
-                subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop","com.ss.android.ugc.trill"])  # Terminate App TikTok
-
                 driver.quit()
                 break  # Exit loop if successful
 
@@ -643,10 +663,16 @@ def main(data):
         }
 
     except Exception as e:
-        tb = traceback.extract_tb(e.__traceback__)
-        error_info = tb[0] 
-        error_file = error_info.filename
-        error_line = error_info.lineno
+        logger.error(f'Error: {e}')
+        
+        message = str(e)
+        if hasattr(e, '__traceback__') and e.__traceback__:
+            tb = traceback.extract_tb(e.__traceback__)
+            if tb:
+                error_info = tb[0]
+                error_file = error_info.filename
+                error_line = error_info.lineno
+                message = f"Terjadi kesalahan pada file '{error_file}', baris ke-{error_line}"
 
         response = {
             "status": "error",
@@ -655,7 +681,7 @@ def main(data):
             "task_id": task_id,
             "task_type": "upload_mobile",
             "processed_at": time.strftime("%Y-%m-%d %H:%M:%S"),
-            "message": f"Terjadi kesalahan pada file '{error_file}', baris ke-{error_line}"
+            "message": message
         }
     finally:
         subprocess.run(["adb", "-s", device_udid, "shell", "input", "keyevent", "3"])  # Home

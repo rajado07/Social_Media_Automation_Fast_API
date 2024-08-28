@@ -36,21 +36,29 @@ async def run_python_script(script_name, data):
         )
         stdout, stderr = await result.communicate()
         output = stdout.decode().strip()
+        error_output = stderr.decode().strip()
 
-        if stderr:
-            logging.error(f"Error running script {python_script}: {stderr.decode().strip()}")
-            return {"status": "error", "error": stderr.decode().strip()}
+        # Gabungkan stdout dan stderr untuk memastikan semua output terperiksa
+        combined_output = output + error_output
 
         try:
-            # Gunakan regex untuk mengekstrak JSON yang valid dari output
-            json_output = re.search(r'\{.*\}', output)
+            # Gunakan regex untuk mengekstrak JSON yang valid dari output gabungan
+            json_output = re.search(r'\{.*\}', combined_output)
             if json_output:
                 response_data = json.loads(json_output.group())
                 return response_data
             else:
-                return {"status": "error", "message": "Invalid JSON output from script", "output": output}
+                return {
+                    "status": "error",
+                    "message": "Invalid JSON output from script",
+                    "output": combined_output
+                }
         except json.JSONDecodeError:
-            return {"status": "error", "message": "Invalid JSON output from script", "output": output}
+            return {
+                "status": "error",
+                "message": "JSON decode error",
+                "output": combined_output
+            }
 
     except Exception as e:
         logging.exception("Exception occurred while running script")
@@ -209,9 +217,11 @@ async def get_upload_screenshot(task_id: int):
     # Check if any of the files exist
     for file_path in possible_files:
         if os.path.exists(file_path):
-            # Construct the URL to the file
+            # Get the last modified time of the file
+            last_modified_time = os.path.getmtime(file_path)
+            # Add a cache-busting query parameter with the last modified time
             filename = os.path.basename(file_path)
-            image_url = f"{base_url}/static/{filename}"
+            image_url = f"{base_url}/static/{filename}?v={last_modified_time}"
             return {"imageUrl": image_url}
     
     # If no file is found, raise a 404 error
