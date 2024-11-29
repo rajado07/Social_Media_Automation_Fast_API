@@ -262,10 +262,10 @@ def main(data):
                         driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Download again")').click()
                     except NoSuchElementException:
                         pass
-                    try:
-                        driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Download")').click()
-                    except NoSuchElementException:
-                        pass
+                    # try:
+                    #     driver.find_element(MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Download")').click()
+                    # except NoSuchElementException:
+                    #     pass
                     time.sleep(5)
 
                     # SLIDE KE BAWAH UNTUK KE NOTIF
@@ -284,6 +284,7 @@ def main(data):
                             logger.success("Video downloaded sucessfully")
                             subprocess.run(["adb", "-s", device_udid, "shell", "input", "keyevent", "4"])  # Back
                             wait.until(EC.element_to_be_clickable((MobileBy.XPATH, '//android.widget.ImageButton[@content-desc="Switch or close tabs"]'))).click()
+                            time.sleep(5)
                             wait.until(EC.element_to_be_clickable((MobileBy.XPATH, '//android.widget.ImageButton[@content-desc="Customize and control Google Chrome"]'))).click()
                             wait.until(EC.element_to_be_clickable((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Close all tabs")'))).click()
                             wait.until(EC.element_to_be_clickable((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().className("android.widget.Button").textContains("Close all tabs")'))).click()
@@ -301,8 +302,11 @@ def main(data):
                             time.sleep(3)  # Jeda 3 detik sebelum memeriksa kembali
                 
                 else:
-                    logger.info(f"Invalid Link: {drive}, {dropbox}, or {sharePoint} not found in the link.")
-                    return "Invalid Link"
+                    logger.error(f"Invalid Link: {drive}, {dropbox}, or {sharePoint} not found in the link.")
+                    take_screenshot(task_id,driver,logger)
+                    driver.quit()
+                    response = timeout_response(device_info, task_id, message=f"Failed: Invalid Link: {drive}, {dropbox}, or {sharePoint} not found in the link.")
+                    return response
                 
                 time.sleep(10)
                 subprocess.run(["adb", "-s", device_udid, "shell", "input", "keyevent", "3"])  # Home
@@ -552,7 +556,7 @@ def main(data):
                             time.sleep(5)
 
                             # Masuk ke halaman produk dan pilih produk
-                            add_product = wait.until(EC.presence_of_element_located((MobileBy.XPATH, "//android.widget.TextView[@text='Product']")))
+                            add_product = wait.until(EC.presence_of_element_located((MobileBy.CLASS_NAME, "com.bytedance.ies.xelement.input.LynxInputView")))
                             action = TouchAction(driver)
                             action.tap(x=add_product.location['x'], y=add_product.location['y']).perform()
                             time.sleep(5)
@@ -645,6 +649,7 @@ def main(data):
                 subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop", "com.ss.android.ugc.trill"])
                 subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop", "net.fast_notepad_notes_app.fastnotepad"])
                 subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop", "com.termux"])
+                subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop", "com.android.chrome"])  # Terminate App chrome
 
                 logger.error(f"Upload Attempt {attempt + 1}  Failed !")
                 if attempt == max_retries - 1:  # Last attempt
