@@ -12,9 +12,6 @@ from selenium.webdriver.support import expected_conditions as EC
 from appium.webdriver.common.mobileby import MobileBy
 from selenium.common.exceptions import TimeoutException , WebDriverException
 
-def send_text_via_adb_shell(device_udid, text):
-    subprocess.run(["adb", "-s", device_udid, "shell", "input", "text", text])
-
 def scroll_and_click_text(target_element_text, driver):
     driver.implicitly_wait(10)
     element_found = False
@@ -66,7 +63,7 @@ def main(data):
             wait = WebDriverWait(driver, 30)
 
             subprocess.run(["adb", "-s", device_udid, "shell","input", "keyevent", "3"])  # Home
-            subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop","com.ss.android.ugc.trill"])
+            subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop","com.instagram.android"])
 
             wait.until(EC.element_to_be_clickable((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().text("Fast Notepad")'))).click()
             wait.until(EC.element_to_be_clickable((MobileBy.ID, 'net.fast_notepad_notes_app.fastnotepad:id/fab'))).click()
@@ -82,20 +79,18 @@ def main(data):
 
             subprocess.run(["adb", "-s", device_udid, "shell","input", "tap", str(989), str(1455)])   # Like Reels
             logger.success('Post successfully liked')
-
+            
             wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Add comment")'))).click()
-            wait.until(EC.presence_of_element_located((MobileBy.ANDROID_UIAUTOMATOR, 'new UiSelector().textContains("Add a")'))).click()
+            comment_field = wait.until(EC.presence_of_element_located((MobileBy.ID, 'com.instagram.android:id/layout_comment_thread_edittext')))
+            comment_field.send_keys(comment_to_use) 
             time.sleep(5)
-            send_text_via_adb_shell(device_udid, comment_to_use)
-            time.sleep(5)
-            subprocess.run(["adb", "-s", device_udid, "shell", "input", "tap", str(994), str(1456)])   # Click Post Comment on Reels
-            TouchAction(driver).tap(None, 1674, 2553, 1).perform()  # Click Post
-            time.sleep(5)
+            subprocess.run(["adb", "-s", device_udid, "shell", "input", "tap", str(974), str(1492)])   # Click Post Comment on Reels
+            time.sleep(15)
             logger.success(f"Successfully posted comment : {comment_to_use}")
             driver.quit()
             break
 
-        # Create a response dictionary
+        # Create a response dictionarys
         response = {
             "status": "success",
             "device_id": device_info.get("id"),
@@ -119,7 +114,7 @@ def main(data):
         }
     finally:
         subprocess.run(["adb", "-s", device_udid, "shell","input", "keyevent", "3"])  # Home
-        subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop","com.ss.android.ugc.trill"])
+        subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop","com.instagram.android"])
         subprocess.run(["adb", "-s", device_udid, "shell", "am", "force-stop", "net.fast_notepad_notes_app.fastnotepad"])
         subprocess.run(["adb", "-s", device_udid, "shell","am", "force-stop", "com.termux"])
         try:
